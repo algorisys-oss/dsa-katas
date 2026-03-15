@@ -1,0 +1,832 @@
+{
+  "phases": [
+    {
+      "phase": 0,
+      "phase_title": "Thinking Like a Programmer",
+      "tutorials": [
+        {
+          "id": "what-is-an-algorithm",
+          "sequence": 1,
+          "title": "What Is an Algorithm",
+          "path": "tutorials/phase-00/01-what-is-an-algorithm.md"
+        },
+        {
+          "id": "steps-sequence-and-precision",
+          "sequence": 2,
+          "title": "Steps, Sequence, and Precision",
+          "path": "tutorials/phase-00/02-steps-sequence-and-precision.md"
+        },
+        {
+          "id": "reading-and-writing-pseudocode",
+          "sequence": 3,
+          "title": "Reading and Writing Pseudocode",
+          "path": "tutorials/phase-00/03-reading-and-writing-pseudocode.md"
+        },
+        {
+          "id": "variables-assignment-and-state",
+          "sequence": 4,
+          "title": "Variables, Assignment, and State",
+          "path": "tutorials/phase-00/04-variables-assignment-and-state.md"
+        },
+        {
+          "id": "loops-and-conditions-in-pseudocode",
+          "sequence": 5,
+          "title": "Loops and Conditions in Pseudocode",
+          "path": "tutorials/phase-00/05-loops-and-conditions-in-pseudocode.md"
+        }
+      ]
+    },
+    {
+      "phase": 1,
+      "phase_title": "Your First Code",
+      "tutorials": [
+        {
+          "id": "hello-world-js-c99",
+          "sequence": 1,
+          "title": "Hello World in JavaScript and C99",
+          "path": "tutorials/phase-01/01-hello-world-in-javascript-and-c99.md"
+        },
+        {
+          "id": "variables-and-types-across-languages",
+          "sequence": 2,
+          "title": "Variables and Types Across Languages",
+          "path": "tutorials/phase-01/02-variables-and-types-across-languages.md"
+        },
+        {
+          "id": "conditionals-if-else-switch",
+          "sequence": 3,
+          "title": "Conditionals — If, Else, Switch",
+          "path": "tutorials/phase-01/03-conditionals-if-else-switch.md"
+        },
+        {
+          "id": "loops-for-while-do-while",
+          "sequence": 4,
+          "title": "Loops — For, While, Do-While",
+          "path": "tutorials/phase-01/04-loops-for-while-do-while.md"
+        },
+        {
+          "id": "functions-and-returning-values",
+          "sequence": 5,
+          "title": "Functions and Returning Values",
+          "path": "tutorials/phase-01/05-functions-and-returning-values.md"
+        }
+      ]
+    },
+    {
+      "phase": 2,
+      "phase_title": "Arrays and Complexity",
+      "tutorials": [
+        {
+          "id": "what-is-an-array",
+          "sequence": 1,
+          "title": "What Is an Array",
+          "path": "tutorials/phase-02/01-what-is-an-array.md"
+        },
+        {
+          "id": "traversing-and-printing-arrays",
+          "sequence": 2,
+          "title": "Traversing and Printing Arrays",
+          "path": "tutorials/phase-02/02-traversing-and-printing-arrays.md"
+        },
+        {
+          "id": "inserting-and-deleting-from-arrays",
+          "sequence": 3,
+          "title": "Inserting and Deleting from Arrays",
+          "path": "tutorials/phase-02/03-inserting-and-deleting-from-arrays.md"
+        },
+        {
+          "id": "counting-steps-introduction-to-big-o",
+          "sequence": 4,
+          "title": "Counting Steps — Introduction to Big-O",
+          "path": "tutorials/phase-02/04-counting-steps-introduction-to-big-o.md"
+        },
+        {
+          "id": "o1-on-on-squared-by-example",
+          "sequence": 5,
+          "title": "O(1), O(n), and O(n²) by Example",
+          "path": "tutorials/phase-02/05-o1-on-and-on-squared-by-example.md"
+        },
+        {
+          "id": "space-complexity-memory-matters-too",
+          "sequence": 6,
+          "title": "Space Complexity — Memory Matters Too",
+          "path": "tutorials/phase-02/06-space-complexity-memory-matters-too.md"
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "phase_title": "Searching",
+      "tutorials": [
+        {
+          "id": "linear-search",
+          "sequence": 1,
+          "title": "Linear Search",
+          "path": "tutorials/phase-03/01-linear-search.md"
+        },
+        {
+          "id": "binary-search-on-sorted-arrays",
+          "sequence": 2,
+          "title": "Binary Search on Sorted Arrays",
+          "path": "tutorials/phase-03/02-binary-search-on-sorted-arrays.md"
+        },
+        {
+          "id": "binary-search-variants",
+          "sequence": 3,
+          "title": "Binary Search Variants — First, Last, Closest",
+          "path": "tutorials/phase-03/03-binary-search-variants.md"
+        },
+        {
+          "id": "two-pointer-technique",
+          "sequence": 4,
+          "title": "Two Pointer Technique",
+          "path": "tutorials/phase-03/04-two-pointer-technique.md"
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "phase_title": "Basic Sorting",
+      "tutorials": [
+        {
+          "id": "why-sorting-matters",
+          "sequence": 1,
+          "title": "Why Sorting Matters",
+          "path": "tutorials/phase-04/01-why-sorting-matters.md"
+        },
+        {
+          "id": "bubble-sort",
+          "sequence": 2,
+          "title": "Bubble Sort",
+          "path": "tutorials/phase-04/02-bubble-sort.md"
+        },
+        {
+          "id": "selection-sort",
+          "sequence": 3,
+          "title": "Selection Sort",
+          "path": "tutorials/phase-04/03-selection-sort.md"
+        },
+        {
+          "id": "insertion-sort",
+          "sequence": 4,
+          "title": "Insertion Sort",
+          "path": "tutorials/phase-04/04-insertion-sort.md"
+        },
+        {
+          "id": "comparing-simple-sorts",
+          "sequence": 5,
+          "title": "Comparing Simple Sorts — When to Use Which",
+          "path": "tutorials/phase-04/05-comparing-simple-sorts.md"
+        }
+      ]
+    },
+    {
+      "phase": 5,
+      "phase_title": "Recursion",
+      "tutorials": [
+        {
+          "id": "what-is-recursion",
+          "sequence": 1,
+          "title": "What Is Recursion — The Call Stack",
+          "path": "tutorials/phase-05/01-what-is-recursion-the-call-stack.md"
+        },
+        {
+          "id": "factorial-and-fibonacci",
+          "sequence": 2,
+          "title": "Factorial and Fibonacci",
+          "path": "tutorials/phase-05/02-factorial-and-fibonacci.md"
+        },
+        {
+          "id": "recursion-on-arrays",
+          "sequence": 3,
+          "title": "Recursion on Arrays — Sum, Max, Reverse",
+          "path": "tutorials/phase-05/03-recursion-on-arrays.md"
+        },
+        {
+          "id": "recursion-vs-iteration",
+          "sequence": 4,
+          "title": "Recursion vs Iteration — Tradeoffs",
+          "path": "tutorials/phase-05/04-recursion-vs-iteration.md"
+        },
+        {
+          "id": "tail-recursion-and-stack-overflow",
+          "sequence": 5,
+          "title": "Tail Recursion and Stack Overflow",
+          "path": "tutorials/phase-05/05-tail-recursion-and-stack-overflow.md"
+        }
+      ]
+    },
+    {
+      "phase": 6,
+      "phase_title": "Linked Lists",
+      "tutorials": [
+        {
+          "id": "what-is-a-linked-list",
+          "sequence": 1,
+          "title": "Nodes and Pointers — What Is a Linked List",
+          "path": "tutorials/phase-06/01-nodes-and-pointers-what-is-a-linked-list.md"
+        },
+        {
+          "id": "singly-linked-list",
+          "sequence": 2,
+          "title": "Singly Linked List — Insert, Delete, Search",
+          "path": "tutorials/phase-06/02-singly-linked-list-insert-delete-search.md"
+        },
+        {
+          "id": "doubly-linked-list",
+          "sequence": 3,
+          "title": "Doubly Linked List",
+          "path": "tutorials/phase-06/03-doubly-linked-list.md"
+        },
+        {
+          "id": "circular-linked-list",
+          "sequence": 4,
+          "title": "Circular Linked List",
+          "path": "tutorials/phase-06/04-circular-linked-list.md"
+        },
+        {
+          "id": "arrays-vs-linked-lists",
+          "sequence": 5,
+          "title": "Arrays vs Linked Lists — The Real Tradeoffs",
+          "path": "tutorials/phase-06/05-arrays-vs-linked-lists.md"
+        }
+      ]
+    },
+    {
+      "phase": 7,
+      "phase_title": "Stacks and Queues",
+      "tutorials": [
+        {
+          "id": "stack-lifo",
+          "sequence": 1,
+          "title": "The Stack — LIFO Principle",
+          "path": "tutorials/phase-07/01-the-stack-lifo-principle.md"
+        },
+        {
+          "id": "stack-implementation",
+          "sequence": 2,
+          "title": "Stack Implementation — Array and Linked List",
+          "path": "tutorials/phase-07/02-stack-implementation-array-and-linked-list.md"
+        },
+        {
+          "id": "queue-fifo",
+          "sequence": 3,
+          "title": "The Queue — FIFO Principle",
+          "path": "tutorials/phase-07/03-the-queue-fifo-principle.md"
+        },
+        {
+          "id": "queue-implementation",
+          "sequence": 4,
+          "title": "Queue Implementation — Array and Linked List",
+          "path": "tutorials/phase-07/04-queue-implementation-array-and-linked-list.md"
+        },
+        {
+          "id": "stack-queue-applications",
+          "sequence": 5,
+          "title": "Applications — Balanced Parentheses, BFS Preview",
+          "path": "tutorials/phase-07/05-applications-balanced-parentheses-bfs-preview.md"
+        }
+      ]
+    },
+    {
+      "phase": 8,
+      "phase_title": "Efficient Sorting",
+      "tutorials": [
+        {
+          "id": "divide-and-conquer",
+          "sequence": 1,
+          "title": "Divide and Conquer — The Idea",
+          "path": "tutorials/phase-08/01-divide-and-conquer-the-idea.md"
+        },
+        {
+          "id": "merge-sort",
+          "sequence": 2,
+          "title": "Merge Sort",
+          "path": "tutorials/phase-08/02-merge-sort.md"
+        },
+        {
+          "id": "quicksort",
+          "sequence": 3,
+          "title": "Quicksort and Partition",
+          "path": "tutorials/phase-08/03-quicksort-and-partition.md"
+        },
+        {
+          "id": "quicksort-pivot-strategies",
+          "sequence": 4,
+          "title": "Quicksort Pivot Strategies",
+          "path": "tutorials/phase-08/04-quicksort-pivot-strategies.md"
+        },
+        {
+          "id": "counting-sort-and-radix-sort",
+          "sequence": 5,
+          "title": "Counting Sort and Radix Sort",
+          "path": "tutorials/phase-08/05-counting-sort-and-radix-sort.md"
+        }
+      ]
+    },
+    {
+      "phase": 9,
+      "phase_title": "Hash Tables",
+      "tutorials": [
+        {
+          "id": "what-is-hashing-keys-to-indices",
+          "sequence": 1,
+          "title": "What Is Hashing — Keys to Indices",
+          "path": "tutorials/phase-09/01-what-is-hashing-keys-to-indices.md"
+        },
+        {
+          "id": "hash-functions-properties-and-design",
+          "sequence": 2,
+          "title": "Hash Functions — Properties and Design",
+          "path": "tutorials/phase-09/02-hash-functions-properties-and-design.md"
+        },
+        {
+          "id": "collision-handling-chaining",
+          "sequence": 3,
+          "title": "Collision Handling — Chaining",
+          "path": "tutorials/phase-09/03-collision-handling-chaining.md"
+        },
+        {
+          "id": "collision-handling-open-addressing",
+          "sequence": 4,
+          "title": "Collision Handling — Open Addressing",
+          "path": "tutorials/phase-09/04-collision-handling-open-addressing.md"
+        },
+        {
+          "id": "hash-table-full-implementation",
+          "sequence": 5,
+          "title": "Hash Table — Full Implementation and Analysis",
+          "path": "tutorials/phase-09/05-hash-table-full-implementation-and-analysis.md"
+        }
+      ]
+    },
+    {
+      "phase": 10,
+      "phase_title": "Trees Foundations",
+      "tutorials": [
+        {
+          "id": "what-is-a-tree-terminology-and-properties",
+          "sequence": 1,
+          "title": "What Is a Tree — Terminology and Properties",
+          "path": "tutorials/phase-10/01-what-is-a-tree-terminology-and-properties.md"
+        },
+        {
+          "id": "binary-tree-node-structure-and-construction",
+          "sequence": 2,
+          "title": "Binary Tree — Node Structure and Construction",
+          "path": "tutorials/phase-10/02-binary-tree-node-structure-and-construction.md"
+        },
+        {
+          "id": "tree-traversal-inorder-preorder-postorder",
+          "sequence": 3,
+          "title": "Tree Traversal — Inorder, Preorder, Postorder",
+          "path": "tutorials/phase-10/03-tree-traversal-inorder-preorder-postorder.md"
+        },
+        {
+          "id": "level-order-traversal-bfs-on-trees",
+          "sequence": 4,
+          "title": "Level-Order Traversal (BFS on Trees)",
+          "path": "tutorials/phase-10/04-level-order-traversal-bfs-on-trees.md"
+        },
+        {
+          "id": "tree-height-depth-and-size",
+          "sequence": 5,
+          "title": "Tree Height, Depth, and Size",
+          "path": "tutorials/phase-10/05-tree-height-depth-and-size.md"
+        }
+      ]
+    },
+    {
+      "phase": 11,
+      "phase_title": "Binary Search Trees",
+      "tutorials": [
+        {
+          "id": "the-bst-property",
+          "sequence": 1,
+          "title": "The BST Property",
+          "path": "tutorials/phase-11/01-the-bst-property.md"
+        },
+        {
+          "id": "bst-search-and-insert",
+          "sequence": 2,
+          "title": "BST Search and Insert",
+          "path": "tutorials/phase-11/02-bst-search-and-insert.md"
+        },
+        {
+          "id": "bst-delete-the-three-cases",
+          "sequence": 3,
+          "title": "BST Delete — The Three Cases",
+          "path": "tutorials/phase-11/03-bst-delete-the-three-cases.md"
+        },
+        {
+          "id": "bst-degeneracy-why-balance-matters",
+          "sequence": 4,
+          "title": "BST Degeneracy — Why Balance Matters",
+          "path": "tutorials/phase-11/04-bst-degeneracy-why-balance-matters.md"
+        }
+      ]
+    },
+    {
+      "phase": 12,
+      "phase_title": "Heaps and Priority Queues",
+      "tutorials": [
+        {
+          "id": "what-is-a-heap-min-max",
+          "sequence": 1,
+          "title": "What Is a Heap — Min-Heap and Max-Heap",
+          "path": "tutorials/phase-12/01-what-is-a-heap-min-heap-and-max-heap.md"
+        },
+        {
+          "id": "heap-operations-insert-and-extract",
+          "sequence": 2,
+          "title": "Heap Operations — Insert and Extract",
+          "path": "tutorials/phase-12/02-heap-operations-insert-and-extract.md"
+        },
+        {
+          "id": "heapify-building-heap-on",
+          "sequence": 3,
+          "title": "Heapify and Building a Heap in O(n)",
+          "path": "tutorials/phase-12/03-heapify-and-building-a-heap-in-on.md"
+        },
+        {
+          "id": "heap-sort",
+          "sequence": 4,
+          "title": "Heap Sort",
+          "path": "tutorials/phase-12/04-heap-sort.md"
+        }
+      ]
+    },
+    {
+      "phase": 13,
+      "phase_title": "Balanced Trees",
+      "tutorials": [
+        {
+          "id": "why-balance",
+          "sequence": 1,
+          "title": "Why Balance — From O(n) to O(log n)",
+          "path": "tutorials/phase-13/01-why-balance-from-on-to-olog-n.md"
+        },
+        {
+          "id": "avl-rotations-explained",
+          "sequence": 2,
+          "title": "AVL Trees — Rotations Explained",
+          "path": "tutorials/phase-13/02-avl-trees-rotations-explained.md"
+        },
+        {
+          "id": "avl-insert-rebalance",
+          "sequence": 3,
+          "title": "AVL Insert and Rebalance",
+          "path": "tutorials/phase-13/03-avl-insert-and-rebalance.md"
+        },
+        {
+          "id": "red-black-trees",
+          "sequence": 4,
+          "title": "Red-Black Trees — Concepts and Tradeoffs",
+          "path": "tutorials/phase-13/04-red-black-trees-concepts-and-tradeoffs.md"
+        },
+        {
+          "id": "b-trees-databases",
+          "sequence": 5,
+          "title": "B-Trees — How Databases Stay Fast",
+          "path": "tutorials/phase-13/05-b-trees-how-databases-stay-fast.md"
+        }
+      ]
+    },
+    {
+      "phase": 14,
+      "phase_title": "Graphs Foundations",
+      "tutorials": [
+        {
+          "id": "what-is-a-graph",
+          "sequence": 1,
+          "title": "What Is a Graph — Vertices, Edges, Terminology",
+          "path": "tutorials/phase-14/01-what-is-a-graph-vertices-edges-terminology.md"
+        },
+        {
+          "id": "graph-representation",
+          "sequence": 2,
+          "title": "Graph Representation — Adjacency List vs Matrix",
+          "path": "tutorials/phase-14/02-graph-representation-adjacency-list-vs-matrix.md"
+        },
+        {
+          "id": "breadth-first-search",
+          "sequence": 3,
+          "title": "Breadth-First Search",
+          "path": "tutorials/phase-14/03-breadth-first-search.md"
+        },
+        {
+          "id": "depth-first-search",
+          "sequence": 4,
+          "title": "Depth-First Search",
+          "path": "tutorials/phase-14/04-depth-first-search.md"
+        },
+        {
+          "id": "cycle-detection",
+          "sequence": 5,
+          "title": "Cycle Detection in Directed and Undirected Graphs",
+          "path": "tutorials/phase-14/05-cycle-detection-in-directed-and-undirected-graphs.md"
+        }
+      ]
+    },
+    {
+      "phase": 15,
+      "phase_title": "Graphs Shortest Paths",
+      "tutorials": [
+        {
+          "id": "weighted-graphs-shortest-path",
+          "sequence": 1,
+          "title": "Weighted Graphs and the Shortest Path Problem",
+          "path": "tutorials/phase-15/01-weighted-graphs-and-the-shortest-path-problem.md"
+        },
+        {
+          "id": "dijkstras-algorithm",
+          "sequence": 2,
+          "title": "Dijkstra's Algorithm",
+          "path": "tutorials/phase-15/02-dijkstras-algorithm.md"
+        },
+        {
+          "id": "bellman-ford",
+          "sequence": 3,
+          "title": "Bellman-Ford Algorithm",
+          "path": "tutorials/phase-15/03-bellman-ford-algorithm.md"
+        },
+        {
+          "id": "bfs-shortest-path-revisited",
+          "sequence": 4,
+          "title": "Shortest Path in Unweighted Graphs — BFS Revisited",
+          "path": "tutorials/phase-15/04-shortest-path-in-unweighted-graphs-bfs-revisited.md"
+        }
+      ]
+    },
+    {
+      "phase": 16,
+      "phase_title": "Graphs Advanced",
+      "tutorials": [
+        {
+          "id": "topological-sort",
+          "sequence": 1,
+          "title": "Topological Sort — Kahn's and DFS-Based",
+          "path": "tutorials/phase-16/01-topological-sort-kahns-and-dfs-based.md"
+        },
+        {
+          "id": "union-find",
+          "sequence": 2,
+          "title": "Union-Find (Disjoint Set Union)",
+          "path": "tutorials/phase-16/02-union-find-disjoint-set-union.md"
+        },
+        {
+          "id": "kruskal-mst",
+          "sequence": 3,
+          "title": "Minimum Spanning Tree — Kruskal's Algorithm",
+          "path": "tutorials/phase-16/03-minimum-spanning-tree-kruskals-algorithm.md"
+        },
+        {
+          "id": "prim-mst",
+          "sequence": 4,
+          "title": "Minimum Spanning Tree — Prim's Algorithm",
+          "path": "tutorials/phase-16/04-minimum-spanning-tree-prims-algorithm.md"
+        }
+      ]
+    },
+    {
+      "phase": 17,
+      "phase_title": "Backtracking",
+      "tutorials": [
+        {
+          "id": "what-is-backtracking",
+          "sequence": 1,
+          "title": "What Is Backtracking — Exhaustive Search with Pruning",
+          "path": "tutorials/phase-17/01-what-is-backtracking-exhaustive-search-with-pruning.md"
+        },
+        {
+          "id": "permutations-combinations",
+          "sequence": 2,
+          "title": "Generating Permutations and Combinations",
+          "path": "tutorials/phase-17/02-generating-permutations-and-combinations.md"
+        },
+        {
+          "id": "n-queens",
+          "sequence": 3,
+          "title": "N-Queens Problem",
+          "path": "tutorials/phase-17/03-n-queens-problem.md"
+        },
+        {
+          "id": "sudoku-solver",
+          "sequence": 4,
+          "title": "Sudoku Solver",
+          "path": "tutorials/phase-17/04-sudoku-solver.md"
+        }
+      ]
+    },
+    {
+      "phase": 18,
+      "phase_title": "Dynamic Programming Introduction",
+      "tutorials": [
+        {
+          "id": "why-dynamic-programming",
+          "sequence": 1,
+          "title": "Why Dynamic Programming — From Recursion to Memoization",
+          "path": "tutorials/phase-18/01-why-dynamic-programming-from-recursion-to-memoization.md"
+        },
+        {
+          "id": "fibonacci-top-down-vs-bottom-up",
+          "sequence": 2,
+          "title": "Fibonacci — Top-Down vs Bottom-Up",
+          "path": "tutorials/phase-18/02-fibonacci-top-down-vs-bottom-up.md"
+        },
+        {
+          "id": "climbing-stairs-and-coin-change",
+          "sequence": 3,
+          "title": "Climbing Stairs and Coin Change",
+          "path": "tutorials/phase-18/03-climbing-stairs-and-coin-change.md"
+        },
+        {
+          "id": "longest-increasing-subsequence",
+          "sequence": 4,
+          "title": "Longest Increasing Subsequence",
+          "path": "tutorials/phase-18/04-longest-increasing-subsequence.md"
+        },
+        {
+          "id": "01-knapsack",
+          "sequence": 5,
+          "title": "0/1 Knapsack Problem",
+          "path": "tutorials/phase-18/05-01-knapsack-problem.md"
+        }
+      ]
+    },
+    {
+      "phase": 19,
+      "phase_title": "Dynamic Programming Intermediate",
+      "tutorials": [
+        {
+          "id": "longest-common-subsequence",
+          "sequence": 1,
+          "title": "Longest Common Subsequence",
+          "path": "tutorials/phase-19/01-longest-common-subsequence.md"
+        },
+        {
+          "id": "edit-distance",
+          "sequence": 2,
+          "title": "Edit Distance",
+          "path": "tutorials/phase-19/02-edit-distance.md"
+        },
+        {
+          "id": "matrix-chain-multiplication",
+          "sequence": 3,
+          "title": "Matrix Chain Multiplication",
+          "path": "tutorials/phase-19/03-matrix-chain-multiplication.md"
+        },
+        {
+          "id": "dp-on-grids",
+          "sequence": 4,
+          "title": "DP on Grids — Unique Paths and Min Cost Path",
+          "path": "tutorials/phase-19/04-dp-on-grids-unique-paths-and-min-cost-path.md"
+        }
+      ]
+    },
+    {
+      "phase": 20,
+      "phase_title": "Greedy Algorithms",
+      "tutorials": [
+        {
+          "id": "greedy-paradigm",
+          "sequence": 1,
+          "title": "The Greedy Paradigm — When Local Optimum Equals Global",
+          "path": "tutorials/phase-20/01-the-greedy-paradigm-when-local-optimum-equals-global.md"
+        },
+        {
+          "id": "activity-selection",
+          "sequence": 2,
+          "title": "Activity Selection and Interval Scheduling",
+          "path": "tutorials/phase-20/02-activity-selection-and-interval-scheduling.md"
+        },
+        {
+          "id": "huffman-coding",
+          "sequence": 3,
+          "title": "Huffman Coding",
+          "path": "tutorials/phase-20/03-huffman-coding.md"
+        },
+        {
+          "id": "fractional-knapsack-greedy-vs-dp",
+          "sequence": 4,
+          "title": "Fractional Knapsack — Greedy vs DP Knapsack",
+          "path": "tutorials/phase-20/04-fractional-knapsack-greedy-vs-dp-knapsack.md"
+        }
+      ]
+    },
+    {
+      "phase": 21,
+      "phase_title": "Tries and String Algorithms",
+      "tutorials": [
+        {
+          "id": "trie-prefix-tree",
+          "sequence": 1,
+          "title": "The Trie — Prefix Tree Structure",
+          "path": "tutorials/phase-21/01-the-trie-prefix-tree-structure.md"
+        },
+        {
+          "id": "trie-insert-search-autocomplete",
+          "sequence": 2,
+          "title": "Trie Insert, Search, and Autocomplete",
+          "path": "tutorials/phase-21/02-trie-insert-search-and-autocomplete.md"
+        },
+        {
+          "id": "string-matching-kmp",
+          "sequence": 3,
+          "title": "String Matching — Brute Force and KMP",
+          "path": "tutorials/phase-21/03-string-matching-brute-force-and-kmp.md"
+        },
+        {
+          "id": "rabin-karp-rolling-hash",
+          "sequence": 4,
+          "title": "Rabin-Karp — Rolling Hash for Pattern Search",
+          "path": "tutorials/phase-21/04-rabin-karp-rolling-hash-for-pattern-search.md"
+        }
+      ]
+    },
+    {
+      "phase": 22,
+      "phase_title": "Advanced Data Structures",
+      "tutorials": [
+        {
+          "id": "segment-tree-build-query-update",
+          "sequence": 1,
+          "title": "Segment Tree — Build, Query, Update",
+          "path": "tutorials/phase-22/01-segment-tree-build-query-update.md"
+        },
+        {
+          "id": "lazy-propagation-segment-tree",
+          "sequence": 2,
+          "title": "Lazy Propagation on Segment Trees",
+          "path": "tutorials/phase-22/02-lazy-propagation-on-segment-trees.md"
+        },
+        {
+          "id": "fenwick-tree-bit",
+          "sequence": 3,
+          "title": "Fenwick Tree (Binary Indexed Tree)",
+          "path": "tutorials/phase-22/03-fenwick-tree-binary-indexed-tree.md"
+        },
+        {
+          "id": "sparse-table-rmq",
+          "sequence": 4,
+          "title": "Sparse Table for Range Minimum Queries",
+          "path": "tutorials/phase-22/04-sparse-table-for-range-minimum-queries.md"
+        }
+      ]
+    },
+    {
+      "phase": 23,
+      "phase_title": "Algorithm Design Paradigms Review",
+      "tutorials": [
+        {
+          "id": "choosing-algorithm-paradigm",
+          "sequence": 1,
+          "title": "Brute Force, Greedy, DP, Divide-and-Conquer — Choosing the Right Tool",
+          "path": "tutorials/phase-23/01-brute-force-greedy-dp-divide-and-conquer-choosing-the-right-tool.md"
+        },
+        {
+          "id": "problem-decomposition",
+          "sequence": 2,
+          "title": "Problem Decomposition — Reading a Problem and Picking a Strategy",
+          "path": "tutorials/phase-23/02-problem-decomposition-reading-a-problem-and-picking-a-strategy.md"
+        },
+        {
+          "id": "hybrid-problems",
+          "sequence": 3,
+          "title": "Hybrid Problems — Combining Graph, DP, and Greedy",
+          "path": "tutorials/phase-23/03-hybrid-problems-combining-graph-dp-and-greedy.md"
+        }
+      ]
+    },
+    {
+      "phase": 24,
+      "phase_title": "Mastery Capstone Projects",
+      "tutorials": [
+        {
+          "id": "capstone-lru-cache",
+          "sequence": 1,
+          "title": "Capstone — LRU Cache (Hash Map + Doubly Linked List)",
+          "path": "tutorials/phase-24/01-capstone-lru-cache.md"
+        },
+        {
+          "id": "capstone-weighted-grid",
+          "sequence": 2,
+          "title": "Capstone — Shortest Path in a Weighted Grid (Dijkstra + DP)",
+          "path": "tutorials/phase-24/02-capstone-shortest-path-in-a-weighted-grid.md"
+        },
+        {
+          "id": "capstone-autocomplete",
+          "sequence": 3,
+          "title": "Capstone — Text Autocomplete Engine (Trie + Heap)",
+          "path": "tutorials/phase-24/03-capstone-text-autocomplete-engine.md"
+        },
+        {
+          "id": "capstone-task-scheduler",
+          "sequence": 4,
+          "title": "Capstone — Task Scheduler (Graph + Greedy + Priority Queue)",
+          "path": "tutorials/phase-24/04-capstone-task-scheduler.md"
+        }
+      ]
+    }
+  ]
+}
