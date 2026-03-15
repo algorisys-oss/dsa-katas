@@ -1,0 +1,33 @@
+# Compiled C binaries
+*.o
+*.out
+*.exe
+a.out
+
+# C compiled tutorial binaries (no extension)
+tutorials/**/!*.md
+tutorials/**/!*.js
+tutorials/**/!*.c
+
+# Node
+node_modules/
+package-lock.json
+
+# Build output
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local

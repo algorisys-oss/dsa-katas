@@ -1,0 +1,196 @@
+# DSA Tutorial — Progress Tracker
+
+## Platform
+
+### Frontend Setup
+- [ ] Initialize SolidJS + Vite + TailwindCSS project
+- [ ] Sidebar navigation (collapsible, phase/tutorial tree)
+- [ ] Tutorial content renderer (markdown → HTML)
+- [ ] Theme toggle (light/dark) with persistence
+- [ ] Hash-based routing
+
+### Code Execution
+- [ ] Code editor panel (CodeMirror 6, JS + C syntax highlighting)
+- [ ] JavaScript runner (sandboxed Web Worker)
+- [ ] C99 runner (WASM-based TCC compiler)
+- [ ] Output panel (stdout, stderr)
+- [ ] Language tab switcher (JS / C99)
+
+### Dynamic Visualizations
+- [ ] Canvas visualization panel with step-through controls (play/pause/step/speed)
+- [ ] Array visualizer (colored boxes, swap animations, index labels)
+- [ ] Linked list visualizer (nodes + arrows)
+- [ ] Tree visualizer (node diagrams, level-based layout)
+- [ ] Graph visualizer (vertices + edges, adjacency highlighting)
+- [ ] DP table visualizer (grid with fill animation)
+- [ ] Generic state annotation overlay (variable values, pointers)
+
+### Layout
+- [ ] Resizable panels (content / visualization / code+output)
+- [ ] Responsive design for smaller screens
+
+---
+
+## Tutorials
+
+## Phase 00 — Thinking Like a Programmer
+- [x] 01 — What Is an Algorithm
+- [x] 02 — Steps, Sequence, and Precision
+- [x] 03 — Reading and Writing Pseudocode
+- [x] 04 — Variables, Assignment, and State
+- [x] 05 — Loops and Conditions in Pseudocode
+
+## Phase 01 — Your First Code
+- [x] 01 — Hello World in JavaScript and C99
+- [x] 02 — Variables and Types Across Languages
+- [x] 03 — Conditionals — If, Else, Switch
+- [x] 04 — Loops — For, While, Do-While
+- [x] 05 — Functions and Returning Values
+
+## Phase 02 — Arrays and Complexity
+- [x] 01 — What Is an Array
+- [x] 02 — Traversing and Printing Arrays
+- [x] 03 — Inserting and Deleting from Arrays
+- [x] 04 — Counting Steps — Introduction to Big-O
+- [x] 05 — O(1), O(n), and O(n²) by Example
+- [x] 06 — Space Complexity — Memory Matters Too
+
+## Phase 03 — Searching
+- [x] 01 — Linear Search
+- [x] 02 — Binary Search on Sorted Arrays
+- [x] 03 — Binary Search Variants — First, Last, Closest
+- [x] 04 — Two Pointer Technique
+
+## Phase 04 — Basic Sorting
+- [x] 01 — Why Sorting Matters
+- [x] 02 — Bubble Sort
+- [x] 03 — Selection Sort
+- [x] 04 — Insertion Sort
+- [ ] 05 — Comparing Simple Sorts — When to Use Which
+
+## Phase 05 — Recursion
+- [x] 01 — What Is Recursion — The Call Stack
+- [x] 02 — Factorial and Fibonacci
+- [x] 03 — Recursion on Arrays — Sum, Max, Reverse
+- [x] 04 — Recursion vs Iteration — Tradeoffs
+- [x] 05 — Tail Recursion and Stack Overflow
+
+## Phase 06 — Linked Lists
+- [x] 01 — Nodes and Pointers — What Is a Linked List
+- [x] 02 — Singly Linked List — Insert, Delete, Search
+- [x] 03 — Doubly Linked List
+- [x] 04 — Circular Linked List
+- [x] 05 — Arrays vs Linked Lists — The Real Tradeoffs
+
+## Phase 07 — Stacks and Queues
+- [ ] 01 — The Stack — LIFO Principle
+- [ ] 02 — Stack Implementation — Array and Linked List
+- [ ] 03 — The Queue — FIFO Principle
+- [ ] 04 — Queue Implementation — Array and Linked List
+- [ ] 05 — Applications — Balanced Parentheses, BFS Preview
+
+## Phase 08 — Efficient Sorting
+- [ ] 01 — Divide and Conquer — The Idea
+- [ ] 02 — Merge Sort
+- [ ] 03 — Quicksort and Partition
+- [ ] 04 — Quicksort Pivot Strategies
+- [ ] 05 — Counting Sort and Radix Sort
+
+## Phase 09 — Hash Tables
+- [ ] 01 — What Is Hashing — Keys to Indices
+- [ ] 02 — Hash Functions — Properties and Design
+- [ ] 03 — Collision Handling — Chaining
+- [ ] 04 — Collision Handling — Open Addressing
+- [ ] 05 — Hash Table — Full Implementation and Analysis
+
+## Phase 10 — Trees Foundations
+- [ ] 01 — What Is a Tree — Terminology and Properties
+- [ ] 02 — Binary Tree — Node Structure and Construction
+- [ ] 03 — Tree Traversal — Inorder, Preorder, Postorder
+- [ ] 04 — Level-Order Traversal (BFS on Trees)
+- [ ] 05 — Tree Height, Depth, and Size
+
+## Phase 11 — Binary Search Trees
+- [ ] 01 — The BST Property
+- [ ] 02 — BST Search and Insert
+- [ ] 03 — BST Delete — The Three Cases
+- [ ] 04 — BST Degeneracy — Why Balance Matters
+
+## Phase 12 — Heaps and Priority Queues
+- [ ] 01 — What Is a Heap — Min-Heap and Max-Heap
+- [ ] 02 — Heap Operations — Insert and Extract
+- [ ] 03 — Heapify and Building a Heap in O(n)
+- [ ] 04 — Heap Sort
+
+## Phase 13 — Balanced Trees
+- [ ] 01 — Why Balance — From O(n) to O(log n)
+- [ ] 02 — AVL Trees — Rotations Explained
+- [ ] 03 — AVL Insert and Rebalance
+- [ ] 04 — Red-Black Trees — Concepts and Tradeoffs
+
+## Phase 14 — Graphs Foundations
+- [ ] 01 — What Is a Graph — Vertices, Edges, Terminology
+- [ ] 02 — Graph Representation — Adjacency List vs Matrix
+- [ ] 03 — Breadth-First Search
+- [ ] 04 — Depth-First Search
+- [ ] 05 — Cycle Detection in Directed and Undirected Graphs
+
+## Phase 15 — Graphs Shortest Paths
+- [ ] 01 — Weighted Graphs and the Shortest Path Problem
+- [ ] 02 — Dijkstra's Algorithm
+- [ ] 03 — Bellman-Ford Algorithm
+- [ ] 04 — Shortest Path in Unweighted Graphs — BFS Revisited
+
+## Phase 16 — Graphs Advanced
+- [ ] 01 — Topological Sort — Kahn's and DFS-Based
+- [ ] 02 — Union-Find (Disjoint Set Union)
+- [ ] 03 — Minimum Spanning Tree — Kruskal's Algorithm
+- [ ] 04 — Minimum Spanning Tree — Prim's Algorithm
+
+## Phase 17 — Backtracking
+- [ ] 01 — What Is Backtracking — Exhaustive Search with Pruning
+- [ ] 02 — Generating Permutations and Combinations
+- [ ] 03 — N-Queens Problem
+- [ ] 04 — Sudoku Solver
+
+## Phase 18 — Dynamic Programming Introduction
+- [ ] 01 — Why Dynamic Programming — From Recursion to Memoization
+- [ ] 02 — Fibonacci — Top-Down vs Bottom-Up
+- [ ] 03 — Climbing Stairs and Coin Change
+- [ ] 04 — Longest Increasing Subsequence
+- [ ] 05 — 0/1 Knapsack Problem
+
+## Phase 19 — Dynamic Programming Intermediate
+- [ ] 01 — Longest Common Subsequence
+- [ ] 02 — Edit Distance
+- [ ] 03 — Matrix Chain Multiplication
+- [ ] 04 — DP on Grids — Unique Paths and Min Cost Path
+
+## Phase 20 — Greedy Algorithms
+- [ ] 01 — The Greedy Paradigm — When Local Optimum Equals Global
+- [ ] 02 — Activity Selection and Interval Scheduling
+- [ ] 03 — Huffman Coding
+- [ ] 04 — Fractional Knapsack — Greedy vs DP Knapsack
+
+## Phase 21 — Tries and String Algorithms
+- [ ] 01 — The Trie — Prefix Tree Structure
+- [ ] 02 — Trie Insert, Search, and Autocomplete
+- [ ] 03 — String Matching — Brute Force and KMP
+- [ ] 04 — Rabin-Karp — Rolling Hash for Pattern Search
+
+## Phase 22 — Advanced Data Structures
+- [ ] 01 — Segment Tree — Build, Query, Update
+- [ ] 02 — Lazy Propagation on Segment Trees
+- [ ] 03 — Fenwick Tree (Binary Indexed Tree)
+- [ ] 04 — Sparse Table for Range Minimum Queries
+
+## Phase 23 — Algorithm Design Paradigms Review
+- [ ] 01 — Brute Force, Greedy, DP, Divide-and-Conquer — Choosing the Right Tool
+- [ ] 02 — Problem Decomposition — Reading a Problem and Picking a Strategy
+- [ ] 03 — Hybrid Problems — Combining Graph, DP, and Greedy
+
+## Phase 24 — Mastery Capstone Projects
+- [ ] 01 — Capstone — LRU Cache (Hash Map + Doubly Linked List)
+- [ ] 02 — Capstone — Shortest Path in a Weighted Grid (Dijkstra + DP)
+- [ ] 03 — Capstone — Text Autocomplete Engine (Trie + Heap)
+- [ ] 04 — Capstone — Task Scheduler (Graph + Greedy + Priority Queue)
