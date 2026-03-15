@@ -83,11 +83,11 @@
 - [x] 05 — Arrays vs Linked Lists — The Real Tradeoffs
 
 ## Phase 07 — Stacks and Queues
-- [ ] 01 — The Stack — LIFO Principle
-- [ ] 02 — Stack Implementation — Array and Linked List
-- [ ] 03 — The Queue — FIFO Principle
-- [ ] 04 — Queue Implementation — Array and Linked List
-- [ ] 05 — Applications — Balanced Parentheses, BFS Preview
+- [x] 01 — The Stack — LIFO Principle
+- [x] 02 — Stack Implementation — Array and Linked List
+- [x] 03 — The Queue — FIFO Principle
+- [x] 04 — Queue Implementation — Array and Linked List
+- [x] 05 — Applications — Balanced Parentheses, BFS Preview
 
 ## Phase 08 — Efficient Sorting
 - [ ] 01 — Divide and Conquer — The Idea
