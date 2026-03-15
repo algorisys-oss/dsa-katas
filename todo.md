@@ -66,7 +66,7 @@
 - [x] 02 — Bubble Sort
 - [x] 03 — Selection Sort
 - [x] 04 — Insertion Sort
-- [ ] 05 — Comparing Simple Sorts — When to Use Which
+- [x] 05 — Comparing Simple Sorts — When to Use Which
 
 ## Phase 05 — Recursion
 - [x] 01 — What Is Recursion — The Call Stack
@@ -117,10 +117,10 @@
 - [x] 04 — BST Degeneracy — Why Balance Matters
 
 ## Phase 12 — Heaps and Priority Queues
-- [ ] 01 — What Is a Heap — Min-Heap and Max-Heap
-- [ ] 02 — Heap Operations — Insert and Extract
-- [ ] 03 — Heapify and Building a Heap in O(n)
-- [ ] 04 — Heap Sort
+- [x] 01 — What Is a Heap — Min-Heap and Max-Heap
+- [x] 02 — Heap Operations — Insert and Extract
+- [x] 03 — Heapify and Building a Heap in O(n)
+- [x] 04 — Heap Sort
 
 ## Phase 13 — Balanced Trees
 - [x] 01 — Why Balance — From O(n) to O(log n)
@@ -168,30 +168,30 @@
 - [x] 04 — DP on Grids — Unique Paths and Min Cost Path
 
 ## Phase 20 — Greedy Algorithms
-- [ ] 01 — The Greedy Paradigm — When Local Optimum Equals Global
-- [ ] 02 — Activity Selection and Interval Scheduling
-- [ ] 03 — Huffman Coding
-- [ ] 04 — Fractional Knapsack — Greedy vs DP Knapsack
+- [x] 01 — The Greedy Paradigm — When Local Optimum Equals Global
+- [x] 02 — Activity Selection and Interval Scheduling
+- [x] 03 — Huffman Coding
+- [x] 04 — Fractional Knapsack — Greedy vs DP Knapsack
 
 ## Phase 21 — Tries and String Algorithms
-- [ ] 01 — The Trie — Prefix Tree Structure
-- [ ] 02 — Trie Insert, Search, and Autocomplete
-- [ ] 03 — String Matching — Brute Force and KMP
-- [ ] 04 — Rabin-Karp — Rolling Hash for Pattern Search
+- [x] 01 — The Trie — Prefix Tree Structure
+- [x] 02 — Trie Insert, Search, and Autocomplete
+- [x] 03 — String Matching — Brute Force and KMP
+- [x] 04 — Rabin-Karp — Rolling Hash for Pattern Search
 
 ## Phase 22 — Advanced Data Structures
-- [ ] 01 — Segment Tree — Build, Query, Update
-- [ ] 02 — Lazy Propagation on Segment Trees
-- [ ] 03 — Fenwick Tree (Binary Indexed Tree)
-- [ ] 04 — Sparse Table for Range Minimum Queries
+- [x] 01 — Segment Tree — Build, Query, Update
+- [x] 02 — Lazy Propagation on Segment Trees
+- [x] 03 — Fenwick Tree (Binary Indexed Tree)
+- [x] 04 — Sparse Table for Range Minimum Queries
 
 ## Phase 23 — Algorithm Design Paradigms Review
-- [ ] 01 — Brute Force, Greedy, DP, Divide-and-Conquer — Choosing the Right Tool
-- [ ] 02 — Problem Decomposition — Reading a Problem and Picking a Strategy
-- [ ] 03 — Hybrid Problems — Combining Graph, DP, and Greedy
+- [x] 01 — Brute Force, Greedy, DP, Divide-and-Conquer — Choosing the Right Tool
+- [x] 02 — Problem Decomposition — Reading a Problem and Picking a Strategy
+- [x] 03 — Hybrid Problems — Combining Graph, DP, and Greedy
 
 ## Phase 24 — Mastery Capstone Projects
-- [ ] 01 — Capstone — LRU Cache (Hash Map + Doubly Linked List)
-- [ ] 02 — Capstone — Shortest Path in a Weighted Grid (Dijkstra + DP)
-- [ ] 03 — Capstone — Text Autocomplete Engine (Trie + Heap)
-- [ ] 04 — Capstone — Task Scheduler (Graph + Greedy + Priority Queue)
+- [x] 01 — Capstone — LRU Cache (Hash Map + Doubly Linked List)
+- [x] 02 — Capstone — Shortest Path in a Weighted Grid (Dijkstra + DP)
+- [x] 03 — Capstone — Text Autocomplete Engine (Trie + Heap)
+- [x] 04 — Capstone — Task Scheduler (Graph + Greedy + Priority Queue)
