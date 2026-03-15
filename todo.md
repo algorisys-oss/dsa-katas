@@ -3,18 +3,18 @@
 ## Platform
 
 ### Frontend Setup
-- [ ] Initialize SolidJS + Vite + TailwindCSS project
-- [ ] Sidebar navigation (collapsible, phase/tutorial tree)
-- [ ] Tutorial content renderer (markdown → HTML)
-- [ ] Theme toggle (light/dark) with persistence
-- [ ] Hash-based routing
+- [x] Initialize SolidJS + Vite + TailwindCSS project
+- [x] Sidebar navigation (collapsible, phase/tutorial tree)
+- [x] Tutorial content renderer (markdown → HTML)
+- [x] Theme toggle (light/dark) with persistence
+- [x] Hash-based routing
 
 ### Code Execution
-- [ ] Code editor panel (CodeMirror 6, JS + C syntax highlighting)
-- [ ] JavaScript runner (sandboxed Web Worker)
+- [x] Code editor panel (CodeMirror 6, JS + C syntax highlighting)
+- [x] JavaScript runner (sandboxed Web Worker)
 - [ ] C99 runner (WASM-based TCC compiler)
-- [ ] Output panel (stdout, stderr)
-- [ ] Language tab switcher (JS / C99)
+- [x] Output panel (stdout, stderr)
+- [x] Language tab switcher (JS / C99)
 
 ### Dynamic Visualizations
 - [ ] Canvas visualization panel with step-through controls (play/pause/step/speed)
@@ -26,7 +26,7 @@
 - [ ] Generic state annotation overlay (variable values, pointers)
 
 ### Layout
-- [ ] Resizable panels (content / visualization / code+output)
+- [x] Resizable panels (content / visualization / code+output)
 - [ ] Responsive design for smaller screens
 
 ---
