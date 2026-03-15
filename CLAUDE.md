@@ -142,7 +142,7 @@ Every algorithm and data structure tutorial includes an interactive canvas visua
 
 ## Curriculum Structure
 
-25 phases, 114 tutorials total. See `todo.md` for the complete checklist.
+25 phases, 115 tutorials total. See `todo.md` for the complete checklist.
 
 | Phases | Focus Area |
 |--------|-----------|

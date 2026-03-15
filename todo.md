@@ -90,31 +90,31 @@
 - [x] 05 — Applications — Balanced Parentheses, BFS Preview
 
 ## Phase 08 — Efficient Sorting
-- [ ] 01 — Divide and Conquer — The Idea
-- [ ] 02 — Merge Sort
-- [ ] 03 — Quicksort and Partition
-- [ ] 04 — Quicksort Pivot Strategies
-- [ ] 05 — Counting Sort and Radix Sort
+- [x] 01 — Divide and Conquer — The Idea
+- [x] 02 — Merge Sort
+- [x] 03 — Quicksort and Partition
+- [x] 04 — Quicksort Pivot Strategies
+- [x] 05 — Counting Sort and Radix Sort
 
 ## Phase 09 — Hash Tables
-- [ ] 01 — What Is Hashing — Keys to Indices
-- [ ] 02 — Hash Functions — Properties and Design
-- [ ] 03 — Collision Handling — Chaining
-- [ ] 04 — Collision Handling — Open Addressing
-- [ ] 05 — Hash Table — Full Implementation and Analysis
+- [x] 01 — What Is Hashing — Keys to Indices
+- [x] 02 — Hash Functions — Properties and Design
+- [x] 03 — Collision Handling — Chaining
+- [x] 04 — Collision Handling — Open Addressing
+- [x] 05 — Hash Table — Full Implementation and Analysis
 
 ## Phase 10 — Trees Foundations
-- [ ] 01 — What Is a Tree — Terminology and Properties
-- [ ] 02 — Binary Tree — Node Structure and Construction
-- [ ] 03 — Tree Traversal — Inorder, Preorder, Postorder
-- [ ] 04 — Level-Order Traversal (BFS on Trees)
-- [ ] 05 — Tree Height, Depth, and Size
+- [x] 01 — What Is a Tree — Terminology and Properties
+- [x] 02 — Binary Tree — Node Structure and Construction
+- [x] 03 — Tree Traversal — Inorder, Preorder, Postorder
+- [x] 04 — Level-Order Traversal (BFS on Trees)
+- [x] 05 — Tree Height, Depth, and Size
 
 ## Phase 11 — Binary Search Trees
-- [ ] 01 — The BST Property
-- [ ] 02 — BST Search and Insert
-- [ ] 03 — BST Delete — The Three Cases
-- [ ] 04 — BST Degeneracy — Why Balance Matters
+- [x] 01 — The BST Property
+- [x] 02 — BST Search and Insert
+- [x] 03 — BST Delete — The Three Cases
+- [x] 04 — BST Degeneracy — Why Balance Matters
 
 ## Phase 12 — Heaps and Priority Queues
 - [ ] 01 — What Is a Heap — Min-Heap and Max-Heap
@@ -123,48 +123,49 @@
 - [ ] 04 — Heap Sort
 
 ## Phase 13 — Balanced Trees
-- [ ] 01 — Why Balance — From O(n) to O(log n)
-- [ ] 02 — AVL Trees — Rotations Explained
-- [ ] 03 — AVL Insert and Rebalance
-- [ ] 04 — Red-Black Trees — Concepts and Tradeoffs
+- [x] 01 — Why Balance — From O(n) to O(log n)
+- [x] 02 — AVL Trees — Rotations Explained
+- [x] 03 — AVL Insert and Rebalance
+- [x] 04 — Red-Black Trees — Concepts and Tradeoffs
+- [x] 05 — B-Trees — How Databases Stay Fast
 
 ## Phase 14 — Graphs Foundations
-- [ ] 01 — What Is a Graph — Vertices, Edges, Terminology
-- [ ] 02 — Graph Representation — Adjacency List vs Matrix
-- [ ] 03 — Breadth-First Search
-- [ ] 04 — Depth-First Search
-- [ ] 05 — Cycle Detection in Directed and Undirected Graphs
+- [x] 01 — What Is a Graph — Vertices, Edges, Terminology
+- [x] 02 — Graph Representation — Adjacency List vs Matrix
+- [x] 03 — Breadth-First Search
+- [x] 04 — Depth-First Search
+- [x] 05 — Cycle Detection in Directed and Undirected Graphs
 
 ## Phase 15 — Graphs Shortest Paths
-- [ ] 01 — Weighted Graphs and the Shortest Path Problem
-- [ ] 02 — Dijkstra's Algorithm
-- [ ] 03 — Bellman-Ford Algorithm
-- [ ] 04 — Shortest Path in Unweighted Graphs — BFS Revisited
+- [x] 01 — Weighted Graphs and the Shortest Path Problem
+- [x] 02 — Dijkstra's Algorithm
+- [x] 03 — Bellman-Ford Algorithm
+- [x] 04 — Shortest Path in Unweighted Graphs — BFS Revisited
 
 ## Phase 16 — Graphs Advanced
-- [ ] 01 — Topological Sort — Kahn's and DFS-Based
-- [ ] 02 — Union-Find (Disjoint Set Union)
-- [ ] 03 — Minimum Spanning Tree — Kruskal's Algorithm
-- [ ] 04 — Minimum Spanning Tree — Prim's Algorithm
+- [x] 01 — Topological Sort — Kahn's and DFS-Based
+- [x] 02 — Union-Find (Disjoint Set Union)
+- [x] 03 — Minimum Spanning Tree — Kruskal's Algorithm
+- [x] 04 — Minimum Spanning Tree — Prim's Algorithm
 
 ## Phase 17 — Backtracking
-- [ ] 01 — What Is Backtracking — Exhaustive Search with Pruning
-- [ ] 02 — Generating Permutations and Combinations
-- [ ] 03 — N-Queens Problem
-- [ ] 04 — Sudoku Solver
+- [x] 01 — What Is Backtracking — Exhaustive Search with Pruning
+- [x] 02 — Generating Permutations and Combinations
+- [x] 03 — N-Queens Problem
+- [x] 04 — Sudoku Solver
 
 ## Phase 18 — Dynamic Programming Introduction
-- [ ] 01 — Why Dynamic Programming — From Recursion to Memoization
-- [ ] 02 — Fibonacci — Top-Down vs Bottom-Up
-- [ ] 03 — Climbing Stairs and Coin Change
-- [ ] 04 — Longest Increasing Subsequence
-- [ ] 05 — 0/1 Knapsack Problem
+- [x] 01 — Why Dynamic Programming — From Recursion to Memoization
+- [x] 02 — Fibonacci — Top-Down vs Bottom-Up
+- [x] 03 — Climbing Stairs and Coin Change
+- [x] 04 — Longest Increasing Subsequence
+- [x] 05 — 0/1 Knapsack Problem
 
 ## Phase 19 — Dynamic Programming Intermediate
-- [ ] 01 — Longest Common Subsequence
-- [ ] 02 — Edit Distance
-- [ ] 03 — Matrix Chain Multiplication
-- [ ] 04 — DP on Grids — Unique Paths and Min Cost Path
+- [x] 01 — Longest Common Subsequence
+- [x] 02 — Edit Distance
+- [x] 03 — Matrix Chain Multiplication
+- [x] 04 — DP on Grids — Unique Paths and Min Cost Path
 
 ## Phase 20 — Greedy Algorithms
 - [ ] 01 — The Greedy Paradigm — When Local Optimum Equals Global
