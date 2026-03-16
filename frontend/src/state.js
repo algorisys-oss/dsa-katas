@@ -42,3 +42,6 @@ export const [sidebarExpanded, setSidebarExpanded] = createSignal(true);
 
 // --- Active language tab ---
 export const [activeLanguage, setActiveLanguage] = createSignal("javascript");
+
+// --- Code workspace maximized ---
+export const [codeMaximized, setCodeMaximized] = createSignal(false);

@@ -3,10 +3,13 @@
 export function renderMarkdown(md) {
   let html = md;
 
-  // Code blocks (``` ... ```)
+  // Code blocks (``` ... ```) — extract into placeholders to protect from later transforms
+  const codeBlocks = [];
   html = html.replace(/```(\w*)\n([\s\S]*?)```/g, (_, lang, code) => {
     const escaped = escapeHtml(code.trimEnd());
-    return `<pre><code class="language-${lang || "text"}">${escaped}</code></pre>`;
+    const placeholder = `<!--CODE_BLOCK_${codeBlocks.length}-->`;
+    codeBlocks.push(`<pre><code class="language-${lang || "text"}">${escaped}</code></pre>`);
+    return placeholder;
   });
 
   // Inline code
@@ -52,6 +55,11 @@ export function renderMarkdown(md) {
 
   // Clean up empty paragraphs
   html = html.replace(/<p>\s*<\/p>/g, "");
+
+  // Restore code blocks
+  codeBlocks.forEach((block, i) => {
+    html = html.replace(`<!--CODE_BLOCK_${i}-->`, block);
+  });
 
   return html;
 }

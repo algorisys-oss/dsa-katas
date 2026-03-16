@@ -1,6 +1,7 @@
-import { createSignal, createResource, Show, createEffect } from "solid-js";
-import { currentTutorialId, activeLanguage, setActiveLanguage } from "../state";
+import { createSignal, createResource, Show } from "solid-js";
+import { currentTutorialId, activeLanguage, setActiveLanguage, theme, toggleTheme, codeMaximized, setCodeMaximized } from "../state";
 import { fetchTutorial } from "../lib/tutorials";
+import { runC } from "../lib/c-runner";
 import CodePanel from "./code-panel";
 import OutputPanel from "./output-panel";
 
@@ -63,11 +64,15 @@ export default function CodeWorkspace() {
     };
   }
 
-  function handleRun(code) {
+  async function handleRun(code) {
     if (activeLanguage() === "javascript") {
       runJavaScript(code);
     } else {
-      setOutput({ success: false, stdout: "", error: "C99 execution requires WASM compiler (coming soon)" });
+      setRunning(true);
+      setOutput(null);
+      const result = await runC(code);
+      setOutput(result);
+      setRunning(false);
     }
   }
 
@@ -92,20 +97,50 @@ export default function CodeWorkspace() {
 
   return (
     <div style={{ display: "flex", "flex-direction": "column", flex: "1", "min-height": "0" }}>
-      {/* Language tabs */}
-      <div class="tab-bar">
-        <button
-          class={`tab ${activeLanguage() === "javascript" ? "tab--active" : ""}`}
-          onClick={() => setActiveLanguage("javascript")}
-        >
-          JavaScript
-        </button>
-        <button
-          class={`tab ${activeLanguage() === "c" ? "tab--active" : ""}`}
-          onClick={() => setActiveLanguage("c")}
-        >
-          C99
-        </button>
+      {/* Language tabs + toolbar */}
+      <div class="tab-bar" style={{ "justify-content": "space-between" }}>
+        <div style={{ display: "flex" }}>
+          <button
+            class={`tab ${activeLanguage() === "javascript" ? "tab--active" : ""}`}
+            onClick={() => setActiveLanguage("javascript")}
+          >
+            JavaScript
+          </button>
+          <button
+            class={`tab ${activeLanguage() === "c" ? "tab--active" : ""}`}
+            onClick={() => setActiveLanguage("c")}
+          >
+            C99
+          </button>
+        </div>
+        <div style={{ display: "flex", "align-items": "center", gap: "0.25rem", "padding-right": "0.5rem" }}>
+          {/* Theme toggle */}
+          <button
+            class="maximize-btn"
+            onClick={toggleTheme}
+            title="Toggle theme"
+            style={{ "font-size": "0.875rem" }}
+          >
+            {theme() === "dark" ? "\u2600" : "\u263E"}
+          </button>
+          {/* Maximize / Minimize toggle */}
+          <button
+            class="maximize-btn"
+            onClick={() => setCodeMaximized(!codeMaximized())}
+            title={codeMaximized() ? "Restore" : "Maximize"}
+          >
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5">
+              {codeMaximized() ? (
+                <>
+                  <rect x="4" y="1" width="9" height="9" rx="1" />
+                  <path d="M4 4H2a1 1 0 00-1 1v7a1 1 0 001 1h7a1 1 0 001-1v-2" />
+                </>
+              ) : (
+                <rect x="1" y="1" width="12" height="12" rx="1" />
+              )}
+            </svg>
+          </button>
+        </div>
       </div>
 
       {/* Code + Output panels */}

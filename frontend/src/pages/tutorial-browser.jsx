@@ -2,7 +2,7 @@ import ThemeToggle from "../components/theme-toggle";
 import Sidebar from "../components/sidebar";
 import TutorialContent from "../components/tutorial-content";
 import CodeWorkspace from "../components/code-workspace";
-import { currentTutorialId } from "../state";
+import { currentTutorialId, codeMaximized } from "../state";
 import { Show } from "solid-js";
 
 export default function TutorialBrowser() {
@@ -47,7 +47,9 @@ export default function TutorialBrowser() {
           }
         >
           <div style={{ display: "flex", "flex-direction": "column", flex: "1", overflow: "hidden" }}>
-            <TutorialContent />
+            <Show when={!codeMaximized()}>
+              <TutorialContent />
+            </Show>
             <CodeWorkspace />
           </div>
         </Show>
