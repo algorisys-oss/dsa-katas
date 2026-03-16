@@ -2,7 +2,7 @@ import { createEffect, onMount, onCleanup, createSignal } from "solid-js";
 import { EditorView, keymap, lineNumbers, highlightActiveLine, drawSelection } from "@codemirror/view";
 import { EditorState, Compartment } from "@codemirror/state";
 import { defaultKeymap, history, historyKeymap } from "@codemirror/commands";
-import { bracketMatching } from "@codemirror/language";
+import { bracketMatching, syntaxHighlighting, defaultHighlightStyle } from "@codemirror/language";
 import { javascript } from "@codemirror/lang-javascript";
 import { cpp } from "@codemirror/lang-cpp";
 import { theme as appTheme } from "../state";
@@ -43,6 +43,7 @@ export default function CodePanel(props) {
         highlightActiveLine(),
         drawSelection(),
         bracketMatching(),
+        syntaxHighlighting(defaultHighlightStyle, { fallback: true }),
         history(),
         keymap.of([...defaultKeymap, ...historyKeymap]),
         langComp.of(getLangExtension()),
