@@ -65,12 +65,27 @@ dsa/
     └── phase-24/      # Mastery Capstone Projects
 ```
 
-## Running the code
+## Running the web app
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+This starts the SolidJS dev server at `http://localhost:5173`. The app includes a sidebar for navigating phases/tutorials, a markdown renderer, code editor, and output panel.
+
+To build for production:
+```bash
+npm run build
+npm run preview
+```
+
+## Running code standalone
 
 **JavaScript:**
 ```bash
-node tutorials/phase-02/01-what-is-an-array.md  # extract JS block and run
-# Or copy the JavaScript code block into Node.js / browser console
+# Copy the JavaScript code block into Node.js / browser console
 ```
 
 **C99:**
