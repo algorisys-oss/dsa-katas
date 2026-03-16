@@ -12,7 +12,7 @@
 
 // ── Piston API provider (tries multiple endpoints with fallback) ──
 const PISTON_ENDPOINTS = [
-  "https://piston.rajeshpillai.com/api/v2/execute",
+  "http://localhost:2000/api/v2/execute",
   "https://emkc.org/api/v2/piston/execute",
 ];
 

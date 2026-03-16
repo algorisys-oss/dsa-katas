@@ -57,6 +57,7 @@ Each tutorial follows a consistent structure:
 dsa/
 ├── README.md
 ├── CLAUDE.md              # Teaching philosophy & content rules
+├── docker-compose.yml     # Piston C99 execution engine
 ├── todo.md                # Progress tracker (checklist)
 ├── tutorials/
 │   ├── phase-00/          # Thinking Like a Programmer
@@ -94,19 +95,39 @@ npm run preview
 
 **JavaScript** runs client-side in a sandboxed Web Worker with a 5-second timeout.
 
-**C99** compiles and runs via a pluggable provider in `frontend/src/lib/c-runner.js`:
+**C99** compiles and runs via [Piston](https://github.com/engineer-man/piston) — a sandboxed code execution engine running real GCC.
 
-| Provider | How it works | Pros | Cons |
-|----------|-------------|------|------|
-| `pistonProvider` (default) | Sends code to the free [Piston API](https://emkc.org) which runs real GCC | Full C99, no setup | Requires internet |
-| `customProvider` (template) | POST to your own backend | Full control, offline | Requires your own server |
+### Setting up Piston (Docker)
 
-To switch providers, edit the single line in `c-runner.js`:
-```js
-const provider = pistonProvider;  // change to customProvider, etc.
+```bash
+# Start Piston
+docker compose up -d
+
+# Install GCC inside the container
+docker exec dsa-piston /piston/packages/pkg-install gcc 10.2.0
+
+# Verify it's running
+curl -s http://localhost:2000/api/v2/runtimes | head
 ```
 
-A commented template for a custom backend is included in the file.
+Piston runs on `http://localhost:2000`. The frontend connects to it automatically.
+
+### C99 provider architecture
+
+The runner in `frontend/src/lib/c-runner.js` uses a pluggable provider pattern with endpoint fallback:
+
+```js
+const PISTON_ENDPOINTS = [
+  "http://localhost:2000/api/v2/execute",   // local Docker (preferred)
+  "https://emkc.org/api/v2/piston/execute", // public fallback
+];
+```
+
+To use your own backend instead, swap the provider:
+
+```js
+const provider = customProvider;  // template included in the file
+```
 
 ## Running code standalone
 
