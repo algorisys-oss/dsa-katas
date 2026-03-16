@@ -56,13 +56,22 @@ Each tutorial follows a consistent structure:
 ```
 dsa/
 ├── README.md
-├── CLAUDE.md          # Teaching philosophy & content rules
-├── todo.md            # Progress tracker (checklist)
-└── tutorials/
-    ├── phase-00/      # Thinking Like a Programmer
-    ├── phase-01/      # Your First Code
-    ├── ...
-    └── phase-24/      # Mastery Capstone Projects
+├── CLAUDE.md              # Teaching philosophy & content rules
+├── todo.md                # Progress tracker (checklist)
+├── tutorials/
+│   ├── phase-00/          # Thinking Like a Programmer
+│   ├── phase-01/          # Your First Code
+│   ├── ...
+│   └── phase-24/          # Mastery Capstone Projects
+└── frontend/
+    └── src/
+        ├── components/    # SolidJS UI components
+        ├── pages/         # Landing + tutorial browser
+        ├── lib/
+        │   ├── tutorials.js   # Tutorial fetch & cache
+        │   ├── markdown.js    # Custom markdown renderer
+        │   └── c-runner.js    # C99 execution (provider-based)
+        └── state.js           # Global signals (theme, nav, language)
 ```
 
 ## Running the web app
@@ -80,6 +89,24 @@ To build for production:
 npm run build
 npm run preview
 ```
+
+## Code execution
+
+**JavaScript** runs client-side in a sandboxed Web Worker with a 5-second timeout.
+
+**C99** compiles and runs via a pluggable provider in `frontend/src/lib/c-runner.js`:
+
+| Provider | How it works | Pros | Cons |
+|----------|-------------|------|------|
+| `pistonProvider` (default) | Sends code to the free [Piston API](https://emkc.org) which runs real GCC | Full C99, no setup | Requires internet |
+| `customProvider` (template) | POST to your own backend | Full control, offline | Requires your own server |
+
+To switch providers, edit the single line in `c-runner.js`:
+```js
+const provider = pistonProvider;  // change to customProvider, etc.
+```
+
+A commented template for a custom backend is included in the file.
 
 ## Running code standalone
 
