@@ -10,29 +10,23 @@
  *   customProvider  — point to your own backend
  */
 
-// ── Piston API provider ──
-const PISTON_URL = "https://emkc.org/api/v2/piston/execute";
+// ── Piston API provider (tries multiple endpoints with fallback) ──
+const PISTON_ENDPOINTS = [
+  "https://piston.rajeshpillai.com/api/v2/execute",
+  "https://emkc.org/api/v2/piston/execute",
+];
 
-async function pistonProvider(code) {
-  const res = await fetch(PISTON_URL, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      language: "c",
-      version: "*",
-      files: [{ name: "main.c", content: code }],
-      compile_timeout: 10000,
-      run_timeout: 5000,
-    }),
+function buildPistonBody(code) {
+  return JSON.stringify({
+    language: "c",
+    version: "*",
+    files: [{ name: "main.c", content: code }],
+    compile_timeout: 10000,
+    run_timeout: 5000,
   });
+}
 
-  if (!res.ok) {
-    return { success: false, stdout: "", error: `API error: ${res.status} ${res.statusText}` };
-  }
-
-  const data = await res.json();
-
-  // Piston returns { run: { stdout, stderr, code, signal }, compile: { ... } }
+function parsePistonResponse(data) {
   const compile = data.compile || {};
   const run = data.run || {};
 
@@ -46,8 +40,31 @@ async function pistonProvider(code) {
       error: run.stderr || `Process exited with code ${run.code}`,
     };
   }
-
   return { success: true, stdout: run.stdout || "", error: run.stderr || "" };
+}
+
+async function pistonProvider(code) {
+  const body = buildPistonBody(code);
+  const errors = [];
+
+  for (const url of PISTON_ENDPOINTS) {
+    try {
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body,
+      });
+      if (!res.ok) {
+        errors.push(`${url}: ${res.status} ${res.statusText}`);
+        continue;
+      }
+      return parsePistonResponse(await res.json());
+    } catch (e) {
+      errors.push(`${url}: ${e.message}`);
+    }
+  }
+
+  return { success: false, stdout: "", error: `All endpoints failed:\n${errors.join("\n")}` };
 }
 
 // ── Custom backend provider (template) ──
