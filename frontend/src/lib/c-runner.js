@@ -21,8 +21,6 @@ function buildPistonBody(code) {
     language: "c",
     version: "*",
     files: [{ name: "main.c", content: code }],
-    compile_timeout: 10000,
-    run_timeout: 5000,
   });
 }
 
@@ -30,6 +28,9 @@ function parsePistonResponse(data) {
   const compile = data.compile || {};
   const run = data.run || {};
 
+  if (compile.message) {
+    return { success: false, stdout: "", error: compile.message };
+  }
   if (compile.stderr) {
     return { success: false, stdout: compile.stdout || "", error: compile.stderr };
   }

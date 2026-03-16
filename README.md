@@ -100,17 +100,23 @@ npm run preview
 ### Setting up Piston (Docker)
 
 ```bash
-# Start Piston
+# Start Piston + CORS proxy
 docker compose up -d
 
-# Install GCC inside the container
-docker exec dsa-piston /piston/packages/pkg-install gcc 10.2.0
+# Install GCC via the Piston API (through the proxy)
+curl -X POST http://localhost:2000/api/v2/packages \
+  -H 'Content-Type: application/json' \
+  -d '{"language":"gcc","version":"10.2.0"}'
 
-# Verify it's running
-curl -s http://localhost:2000/api/v2/runtimes | head
+# Verify GCC is installed
+curl -s http://localhost:2000/api/v2/runtimes
 ```
 
-Piston runs on `http://localhost:2000`. The frontend connects to it automatically.
+This starts two containers:
+- **piston** — the code execution engine (internal, no exposed port)
+- **piston-proxy** — nginx reverse proxy on port 2000 that adds CORS headers so the browser can reach Piston
+
+The frontend connects to `http://localhost:2000` automatically.
 
 ### C99 provider architecture
 
