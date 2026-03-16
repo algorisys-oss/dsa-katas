@@ -1,3 +1,4 @@
+import { createSignal } from "solid-js";
 import ThemeToggle from "../components/theme-toggle";
 import Sidebar from "../components/sidebar";
 import TutorialContent from "../components/tutorial-content";
@@ -6,6 +7,25 @@ import { currentTutorialId, codeMaximized } from "../state";
 import { Show } from "solid-js";
 
 export default function TutorialBrowser() {
+  const [splitRatio, setSplitRatio] = createSignal(0.5);
+  let containerRef;
+
+  function onMouseDown(e) {
+    e.preventDefault();
+    function onMouseMove(e) {
+      if (!containerRef) return;
+      const rect = containerRef.getBoundingClientRect();
+      const ratio = (e.clientX - rect.left) / rect.width;
+      setSplitRatio(Math.max(0.2, Math.min(0.8, ratio)));
+    }
+    function onMouseUp() {
+      document.removeEventListener("mousemove", onMouseMove);
+      document.removeEventListener("mouseup", onMouseUp);
+    }
+    document.addEventListener("mousemove", onMouseMove);
+    document.addEventListener("mouseup", onMouseUp);
+  }
+
   return (
     <div style={{ display: "flex", height: "100vh", overflow: "hidden" }}>
       <Sidebar />
@@ -46,11 +66,16 @@ export default function TutorialBrowser() {
             </div>
           }
         >
-          <div style={{ display: "flex", "flex-direction": "column", flex: "1", overflow: "hidden" }}>
+          <div ref={containerRef} style={{ display: "flex", flex: "1", overflow: "hidden" }}>
             <Show when={!codeMaximized()}>
-              <TutorialContent />
+              <div style={{ "flex-basis": `${splitRatio() * 100}%`, "min-width": "0", overflow: "hidden", display: "flex", "flex-direction": "column" }}>
+                <TutorialContent />
+              </div>
+              <div class="resize-handle" onMouseDown={onMouseDown} />
             </Show>
-            <CodeWorkspace />
+            <div style={{ "flex-basis": codeMaximized() ? "100%" : `${(1 - splitRatio()) * 100}%`, "min-width": "0", overflow: "hidden", display: "flex", "flex-direction": "column" }}>
+              <CodeWorkspace />
+            </div>
           </div>
         </Show>
       </div>
