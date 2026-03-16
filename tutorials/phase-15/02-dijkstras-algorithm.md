@@ -231,9 +231,7 @@ function dijkstra(graph, source) {
 // --- Path reconstruction ---
 
 function getPath(parent, source, target) {
-    if (!parent.has(target) || (dist => dist === Infinity)) {
-        // Check if target is reachable
-    }
+    if (!parent.has(target)) return null;
     const path = [];
     let current = target;
     while (current !== null) {

@@ -157,9 +157,7 @@ function findFirstWhere(arr, condition) {
 }
 
 console.log("\n=== Conditional search ===");
-console.log("First even:", findFirstWhere(numbers, n => n % 2 === 0));  // 1 (value 9? no, 4 at 0... wait)
-// numbers = [4, 9, 2, 7, 5, 1, 8, 3]
-// 4 is even → index 0
+console.log("First even:", findFirstWhere(numbers, n => n % 2 === 0));  // 0 (value 4)
 console.log("First > 6:", findFirstWhere(numbers, n => n > 6));         // 1 (value 9)
 console.log("First > 100:", findFirstWhere(numbers, n => n > 100));     // -1
 
@@ -236,6 +234,7 @@ for (const size of [100, 10000, 1000000]) {
 /* Compile: gcc -std=c99 -Wall linear-search.c -o linear-search */
 
 #include <stdio.h>
+#include <stdlib.h>
 #include <string.h>
 
 void printArray(int arr[], int length) {

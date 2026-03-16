@@ -381,21 +381,21 @@ typedef struct {
     int n;
 } LazySegTree;
 
+/* Build the segment tree recursively from the input array */
+static void build(LazySegTree *lst, int arr[], int node, int s, int e) {
+    if (s == e) { lst->tree[node] = arr[s]; return; }
+    int m = (s + e) / 2;
+    build(lst, arr, 2*node, s, m);
+    build(lst, arr, 2*node+1, m+1, e);
+    lst->tree[node] = lst->tree[2*node] + lst->tree[2*node+1];
+}
+
 LazySegTree *lst_create(int arr[], int n) {
     LazySegTree *lst = malloc(sizeof(LazySegTree));
     lst->n = n;
     lst->tree = calloc(4 * n, sizeof(int));
     lst->lazy = calloc(4 * n, sizeof(int));
-
-    /* Build */
-    void build(int node, int s, int e) {
-        if (s == e) { lst->tree[node] = arr[s]; return; }
-        int m = (s + e) / 2;
-        build(2*node, s, m);
-        build(2*node+1, m+1, e);
-        lst->tree[node] = lst->tree[2*node] + lst->tree[2*node+1];
-    }
-    build(1, 0, n - 1);
+    build(lst, arr, 1, 0, n - 1);
     return lst;
 }
 
@@ -628,7 +628,7 @@ The lazy array doubles the memory, but the time savings are enormous.
 - **Don't pushDown at leaves.** Leaves have no children. Guard your pushDown with `if (start != end)` or let the recursion handle it naturally.
 - **Lazy type must match the update type.** For additive updates, lazy values accumulate (add). For assignment updates (set all to X), lazy replaces. Mixing these requires careful design.
 - **Order matters for combined operations.** If you have both "add" and "set" operations, the lazy tag needs to encode both. This is significantly more complex — start with single-operation lazy trees.
-- **The C99 implementation uses nested functions.** This is a GCC extension, not standard C99. For strict compliance, pass the tree struct as a parameter or use global variables.
+- **Keep helper functions like `build` as static functions** that take the tree struct as a parameter. Avoid nested functions (defining a function inside another function) — that's a GCC extension, not standard C99.
 
 ## Tips
 

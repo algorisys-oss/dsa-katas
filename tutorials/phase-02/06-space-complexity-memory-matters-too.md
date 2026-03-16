@@ -134,6 +134,9 @@ function reverseNew(arr) {
 }
 
 // Remove duplicates using a Set
+// A Set is a collection that stores unique values and can quickly check if
+// a value exists. We'll build our own in Phase 09 — for now, just know it
+// works like a checklist.
 function removeDuplicates(arr) {
     const seen = new Set();
     const result = [];
@@ -149,6 +152,9 @@ function removeDuplicates(arr) {
 }
 
 // Frequency count using a Map
+// A Map is like a Set, but each entry also stores a value alongside the key.
+// Think of it as a dictionary: look up a word (key) and get its definition (value).
+// We'll explore Maps fully in Phase 09.
 function frequencyCount(arr) {
     const freq = new Map();
 
@@ -215,7 +221,7 @@ function twoSumBrute(arr, target) {
 
 // O(n) time, O(n) space
 function twoSumHash(arr, target) {
-    const map = new Map();   // stores value → index
+    const map = new Map();   // stores value → index (see Map explanation above)
 
     for (let i = 0; i < arr.length; i++) {
         const complement = target - arr[i];
@@ -286,8 +292,8 @@ console.log("Original modified — that's the tradeoff");
 //   [3,4,5]
 //   [4,5,6]
 // === Time-Space Tradeoff: Two Sum ===
-// Brute (O(n²) time, O(1) space): [4, 5]  (23 + 42... wait, let me check)
-// Hash  (O(n) time, O(n) space): [4, 5]
+// Brute (O(n²) time, O(1) space): [1, 5]  (7 + 42 = 49)
+// Hash  (O(n) time, O(n) space): [1, 5]
 // === In-place vs Out-of-place ===
 // Out-of-place filter: [2, 4, 6, 8]
 // Original preserved: [1, 2, 3, 4, 5, 6, 7, 8]
@@ -359,6 +365,7 @@ int removeDuplicates(int arr[], int length, int result[]) {
         if (arr[i] > maxVal) maxVal = arr[i];
     }
 
+    /* calloc allocates memory AND initializes all bytes to zero (unlike malloc) */
     int *seen = calloc(maxVal + 1, sizeof(int));
     int count = 0;
 

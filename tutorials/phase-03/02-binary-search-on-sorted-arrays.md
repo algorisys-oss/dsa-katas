@@ -403,8 +403,10 @@ int main(void) {
 
     /* Edge cases */
     printf("\n=== Edge cases ===\n");
-    int empty[] = {};
-    printf("Empty array: %d\n", binarySearch(empty, 0, 5));
+    /* Note: C99 does not allow zero-length arrays. We pass NULL with length 0.
+       binarySearch handles this because the while condition (left <= right)
+       is immediately false when length is 0 (right starts at -1). */
+    printf("Empty array: %d\n", binarySearch(NULL, 0, 5));
 
     int single[] = {5};
     printf("Single (found): %d\n", binarySearch(single, 1, 5));

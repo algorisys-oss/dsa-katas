@@ -103,7 +103,7 @@ int main(void) {
     int age = 16;
     double height = 5.8;
     char name[] = "Alex";      /* character array = string in C */
-    int isStudent = 1;         /* C99 has no built-in boolean: 0 = false, 1 = true */
+    int isStudent = 1;         /* C99 added <stdbool.h> for bool/true/false, but under the hood it's still an integer (0 = false, non-zero = true). Many C programs use plain int. */
 
     printf("%s is %d years old\n", name, age);
     printf("Height: %.1f\n", height);
@@ -143,7 +143,7 @@ Size of char: 1 byte
 - **`int`** — whole numbers (typically 4 bytes, range roughly -2 billion to +2 billion)
 - **`double`** — decimal numbers (8 bytes, high precision)
 - **`char`** — a single character (1 byte). A string is an array of `char`.
-- **No boolean type by default.** Use `int` with `0` for false and `1` (or any non-zero) for true.
+- **Boolean:** C99 added `<stdbool.h>` which provides `bool`, `true`, and `false`. Under the hood, it's still an integer (0 = false, non-zero = true). Many C programs use plain `int` for boolean logic.
 - **`printf` format specifiers:** `%d` for int, `%f` for double (`.1f` means 1 decimal place), `%s` for string, `%zu` for sizes.
 - **`sizeof()`** tells you how many bytes a type uses. This matters because C gives you direct access to memory.
 
@@ -156,7 +156,7 @@ Size of char: 1 byte
 | Integer | `number` | `int` |
 | Decimal | `number` (same type) | `double` or `float` |
 | Text | `string` | `char[]` (array of characters) |
-| Boolean | `boolean` (`true`/`false`) | `int` (`1`/`0`) |
+| Boolean | `boolean` (`true`/`false`) | `bool` via `<stdbool.h>` (or `int` `1`/`0`) |
 | Type declaration | Not needed — inferred | Required before use |
 | Type checking | At runtime (while running) | At compile time (before running) |
 

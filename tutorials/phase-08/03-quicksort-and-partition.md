@@ -398,6 +398,10 @@ void quicksortCount(int arr[], int low, int high) {
     }
 }
 
+static int compareInts(const void *a, const void *b) {
+    return *(const int *)a - *(const int *)b;
+}
+
 int main(void) {
     srand(42);
 
@@ -459,8 +463,7 @@ int main(void) {
         start = clock();
         /* Use stdlib qsort as merge sort proxy */
         /* (actual merge sort omitted for brevity — see tutorial 02) */
-        qsort(arr2, n, sizeof(int), (int(*)(const void*,const void*))
-              ({ int cmp(const void *a, const void *b) { return *(int*)a - *(int*)b; } cmp; }));
+        qsort(arr2, n, sizeof(int), compareInts);
         double mMs = (double)(clock() - start) / CLOCKS_PER_SEC * 1000;
 
         printf("n=%6d: quicksort=%.2fms, stdlib sort=%.2fms\n", n, qMs, mMs);

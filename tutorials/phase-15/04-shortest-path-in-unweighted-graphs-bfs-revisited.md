@@ -175,22 +175,21 @@ function zeroOneBFS(edges, source, V) {
     const dist = new Array(V).fill(Infinity);
     dist[source] = 0;
 
-    // Deque: push_front for weight-0 edges, push_back for weight-1
+    // Use a real deque: unshift adds to front in O(1) amortized for small queues,
+    // and push adds to back. We pop from the front with shift.
     const deque = [source];
-    let front = 0;
 
-    while (front < deque.length) {
-        const v = deque[front++];
+    while (deque.length > 0) {
+        const v = deque.shift();
 
         for (const { node: u, weight } of (edges.get(v) || [])) {
             const newDist = dist[v] + weight;
             if (newDist < dist[u]) {
                 dist[u] = newDist;
                 if (weight === 0) {
-                    // Insert at front (use array — in production, use a real deque)
-                    deque.splice(front, 0, u);
+                    deque.unshift(u);  // Same distance → front of deque
                 } else {
-                    deque.push(u);
+                    deque.push(u);     // +1 distance → back of deque
                 }
             }
         }

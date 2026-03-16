@@ -278,17 +278,15 @@ if (cycle) {
     // Calculate cycle weight
     let cycleWeight = 0;
     for (let i = 0; i < cycle.length - 1; i++) {
-        const edge = graph_edges_find(negCycle, cycle[i], cycle[i + 1]);
-        if (edge) cycleWeight += edge;
+        const edges = negCycle.adj.get(cycle[i]);
+        if (edges) {
+            const edge = edges.find(e => e.node === cycle[i + 1]);
+            if (edge) cycleWeight += edge.weight;
+        }
     }
-}
-
-// Helper
-function graph_edges_find(graph, from, to) {
-    const edges = graph.adj.get(from);
-    if (!edges) return null;
-    const edge = edges.find(e => e.node === to);
-    return edge ? edge.weight : null;
+    console.log("Cycle weight:", cycleWeight);
+} else {
+    console.log("No negative cycle found.");
 }
 
 // Demo 4: Currency arbitrage

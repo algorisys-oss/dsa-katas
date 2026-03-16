@@ -142,8 +142,7 @@ function countBySign(arr) {
 
 console.log("\n=== Count ===");
 console.log("By sign:", countBySign(numbers));
-// { positive: 4, negative: 2, zero: 1 }... wait, let's count: 4,7,3,8,5=5 positive, -2,-1=2 negative, 0=1 zero
-// Actually: 4, 7, 3, 8, 5 are positive (5), -2, -1 are negative (2), 0 is zero (1)
+// { positive: 5, negative: 2, zero: 1 }
 
 // --- FIND: first element matching a condition ---
 
@@ -467,7 +466,12 @@ int main(void) {
 === Backward traversal ===
   [7]: 5
   [6]: 8
-  ...
+  [5]: -1
+  [4]: 3
+  [3]: 0
+  [2]: 7
+  [1]: -2
+  [0]: 4
 === Accumulate ===
 Sum: 24
 === Count ===

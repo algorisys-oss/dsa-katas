@@ -25,11 +25,8 @@ Answer: YES — 2 + 7 = 9
 
 Array: [1, 3, 5, 8]
 Target: 12
-Answer: YES — 4 + 8 = 12... wait, 4 isn't in the list.
-        3 + 5 = 8? No. 5 + 8 = 13? No.
-Actually: NO — no pair sums to 12. Wait:
-        Let me re-check: 1+3=4, 1+5=6, 1+8=9, 3+5=8, 3+8=11, 5+8=13.
-        No pair sums to 12. Correct.
+Answer: NO — no pair sums to 12.
+        (1+3=4, 1+5=6, 1+8=9, 3+5=8, 3+8=11, 5+8=13 — none equal 12.)
 ```
 
 We'll solve this three ways:
@@ -100,6 +97,9 @@ function hasPairSumBrute(arr, target) {
 
 // ============================================================
 // O(n) — LINEAR: Use a Set for instant lookup
+// A Set is a collection that stores unique values and can
+// quickly check if a value exists. We'll build our own in
+// Phase 09 — for now, just know it works like a checklist.
 // ============================================================
 
 function hasPairSumSet(arr, target) {

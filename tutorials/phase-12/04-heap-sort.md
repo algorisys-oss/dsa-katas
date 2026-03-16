@@ -144,12 +144,11 @@ console.log(`\nPhase 1 — Max-heap: [${trace}]`);
 console.log("\nPhase 2 — Extract max:");
 const sorted = [...trace];
 for (let i = sorted.length - 1; i > 0; i--) {
-    console.log(`  Swap ${sorted[0]}↔${sorted[i]}: `, end = "");
     [sorted[0], sorted[i]] = [sorted[i], sorted[0]];
     maxBubbleDown(sorted, i, 0);
     const heapPart = sorted.slice(0, i).join(",");
     const sortedPart = sorted.slice(i).join(",");
-    console.log(`  heap=[${heapPart}] | sorted=[${sortedPart}]`);
+    console.log(`  Swap → heap=[${heapPart}] | sorted=[${sortedPart}]`);
 }
 console.log(`\nResult: [${sorted}]`);
 
