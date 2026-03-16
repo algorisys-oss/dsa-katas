@@ -5,6 +5,7 @@ import { initTheme } from "./state";
 import Landing from "./pages/landing";
 import TutorialBrowser from "./pages/tutorial-browser";
 import "./index.css";
+import "highlight.js/styles/github.css";
 
 function App() {
   const [route, setRoute] = createSignal(window.location.hash || "#/");

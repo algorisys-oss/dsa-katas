@@ -1,4 +1,13 @@
-// Simple markdown → HTML renderer (no external dependencies)
+// Simple markdown → HTML renderer with syntax highlighting via highlight.js
+import hljs from "highlight.js/lib/core";
+import javascript from "highlight.js/lib/languages/javascript";
+import c from "highlight.js/lib/languages/c";
+
+hljs.registerLanguage("javascript", javascript);
+hljs.registerLanguage("c", c);
+
+// Map markdown language tags to highlight.js language names
+const LANG_MAP = { js: "javascript", c99: "c" };
 
 export function renderMarkdown(md) {
   let html = md;
@@ -6,9 +15,16 @@ export function renderMarkdown(md) {
   // Code blocks (``` ... ```) — extract into placeholders to protect from later transforms
   const codeBlocks = [];
   html = html.replace(/```(\w*)\n([\s\S]*?)```/g, (_, lang, code) => {
-    const escaped = escapeHtml(code.trimEnd());
+    const trimmed = code.trimEnd();
+    const hljsLang = LANG_MAP[lang] || lang;
+    let highlighted;
+    if (hljsLang && hljs.getLanguage(hljsLang)) {
+      highlighted = hljs.highlight(trimmed, { language: hljsLang }).value;
+    } else {
+      highlighted = escapeHtml(trimmed);
+    }
     const placeholder = `<!--CODE_BLOCK_${codeBlocks.length}-->`;
-    codeBlocks.push(`<pre><code class="language-${lang || "text"}">${escaped}</code></pre>`);
+    codeBlocks.push(`<pre><code class="hljs language-${lang || "text"}">${highlighted}</code></pre>`);
     return placeholder;
   });
 
