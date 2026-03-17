@@ -195,3 +195,59 @@
 - [x] 02 — Capstone — Shortest Path in a Weighted Grid (Dijkstra + DP)
 - [x] 03 — Capstone — Text Autocomplete Engine (Trie + Heap)
 - [x] 04 — Capstone — Task Scheduler (Graph + Greedy + Priority Queue)
+
+---
+
+## DSA Patterns
+
+## Phase 25 — Array Scanning Patterns
+- [ ] 01 — Prefix Sum — Range Queries in O(1)
+- [ ] 02 — Sliding Window — Fixed Size
+- [ ] 03 — Sliding Window — Variable Size
+- [ ] 04 — Two Pointers — Converging and Partitioning
+
+## Phase 26 — Linked List Patterns
+- [ ] 01 — Fast and Slow Pointers — Cycles and Midpoints
+- [ ] 02 — In-Place Linked List Reversal
+- [ ] 03 — Cyclic Sort — Numbers in Their Home Index
+
+## Phase 27 — Interval and Matrix Patterns
+- [ ] 01 — Overlapping Intervals — Merge, Insert, Schedule
+- [ ] 02 — Matrix Traversal — Spiral, Rotate, Zeroes
+- [ ] 03 — Matrix Search and Flood Fill
+
+## Phase 28 — Binary Search and Stack Patterns
+- [ ] 01 — Modified Binary Search — Rotated Arrays
+- [ ] 02 — Binary Search on the Answer Space
+- [ ] 03 — Monotonic Stack — Next Greater Element
+- [ ] 04 — Bitwise XOR — Finding the Odd One Out
+
+## Phase 29 — Heap Patterns
+- [ ] 01 — Top K Elements — Heaps and Quickselect
+- [ ] 02 — K-Way Merge — Merging Sorted Streams
+- [ ] 03 — Two Heaps — Tracking the Running Median
+
+## Phase 30 — Tree Problem Patterns
+- [ ] 01 — Level-Order Variants — Zigzag, Right View, Depth
+- [ ] 02 — Root-to-Leaf and Path Sum Problems
+- [ ] 03 — Tree Construction from Traversals
+- [ ] 04 — BST Patterns — Validate, Kth, LCA
+
+## Phase 31 — Graph Problem Patterns
+- [ ] 01 — BFS Patterns — Shortest Path and Multi-Source
+- [ ] 02 — DFS Patterns — Components, Cycles, Paths
+- [ ] 03 — Topological Sort — Dependency Resolution
+- [ ] 04 — Union-Find — Dynamic Connectivity
+
+## Phase 32 — Dynamic Programming Patterns
+- [ ] 01 — Take or Not Take — 0/1 Choice DP
+- [ ] 02 — Infinite Supply — Unbounded Knapsack
+- [ ] 03 — Longest Increasing Subsequence and Variants
+- [ ] 04 — DP on Strings — Edit Distance, LCS, Palindromes
+- [ ] 05 — Stocks, Grids, and State Machine DP
+
+## Phase 33 — Greedy and Data Structure Design
+- [ ] 01 — Greedy Scheduling and Resource Allocation
+- [ ] 02 — Greedy on Strings and Parentheses
+- [ ] 03 — Design — LRU Cache
+- [ ] 04 — Design — Combining Simple Structures
