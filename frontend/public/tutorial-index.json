@@ -827,6 +827,264 @@
           "path": "tutorials/phase-24/04-capstone-task-scheduler.md"
         }
       ]
+    },
+    {
+      "phase": 25,
+      "phase_title": "Array Scanning Patterns",
+      "tutorials": [
+        {
+          "id": "prefix-sum-range-queries",
+          "sequence": 1,
+          "title": "Prefix Sum — Range Queries in O(1)",
+          "path": "tutorials/phase-25/01-prefix-sum-range-queries-in-o1.md"
+        },
+        {
+          "id": "sliding-window-fixed-size",
+          "sequence": 2,
+          "title": "Sliding Window — Fixed Size",
+          "path": "tutorials/phase-25/02-sliding-window-fixed-size.md"
+        },
+        {
+          "id": "sliding-window-variable-size",
+          "sequence": 3,
+          "title": "Sliding Window — Variable Size",
+          "path": "tutorials/phase-25/03-sliding-window-variable-size.md"
+        },
+        {
+          "id": "two-pointers-converging-and-partitioning",
+          "sequence": 4,
+          "title": "Two Pointers — Converging and Partitioning",
+          "path": "tutorials/phase-25/04-two-pointers-converging-and-partitioning.md"
+        }
+      ]
+    },
+    {
+      "phase": 26,
+      "phase_title": "Linked List Patterns",
+      "tutorials": [
+        {
+          "id": "fast-and-slow-pointers",
+          "sequence": 1,
+          "title": "Fast and Slow Pointers — Cycles and Midpoints",
+          "path": "tutorials/phase-26/01-fast-and-slow-pointers.md"
+        },
+        {
+          "id": "in-place-linked-list-reversal",
+          "sequence": 2,
+          "title": "In-Place Linked List Reversal",
+          "path": "tutorials/phase-26/02-in-place-linked-list-reversal.md"
+        },
+        {
+          "id": "cyclic-sort",
+          "sequence": 3,
+          "title": "Cyclic Sort — Numbers in Their Home Index",
+          "path": "tutorials/phase-26/03-cyclic-sort.md"
+        }
+      ]
+    },
+    {
+      "phase": 27,
+      "phase_title": "Interval and Matrix Patterns",
+      "tutorials": [
+        {
+          "id": "overlapping-intervals",
+          "sequence": 1,
+          "title": "\"Overlapping Intervals — Merge, Insert, Schedule\"",
+          "path": "tutorials/phase-27/01-overlapping-intervals.md"
+        },
+        {
+          "id": "matrix-traversal-spiral-rotate-zeroes",
+          "sequence": 2,
+          "title": "Matrix Traversal — Spiral, Rotate, Zeroes",
+          "path": "tutorials/phase-27/02-matrix-traversal-spiral-rotate-zeroes.md"
+        },
+        {
+          "id": "matrix-search-and-flood-fill",
+          "sequence": 3,
+          "title": "\"Matrix Search and Flood Fill\"",
+          "path": "tutorials/phase-27/03-matrix-search-and-flood-fill.md"
+        }
+      ]
+    },
+    {
+      "phase": 28,
+      "phase_title": "Binary Search and Stack Patterns",
+      "tutorials": [
+        {
+          "id": "modified-binary-search-rotated-arrays",
+          "sequence": 1,
+          "title": "Modified Binary Search — Rotated Arrays",
+          "path": "tutorials/phase-28/01-modified-binary-search-rotated-arrays.md"
+        },
+        {
+          "id": "binary-search-on-answer-space",
+          "sequence": 2,
+          "title": "Binary Search on the Answer Space",
+          "path": "tutorials/phase-28/02-binary-search-on-the-answer-space.md"
+        },
+        {
+          "id": "monotonic-stack-next-greater-element",
+          "sequence": 3,
+          "title": "Monotonic Stack — Next Greater Element",
+          "path": "tutorials/phase-28/03-monotonic-stack-next-greater-element.md"
+        },
+        {
+          "id": "bitwise-xor-finding-the-odd-one-out",
+          "sequence": 4,
+          "title": "Bitwise XOR — Finding the Odd One Out",
+          "path": "tutorials/phase-28/04-bitwise-xor-finding-the-odd-one-out.md"
+        }
+      ]
+    },
+    {
+      "phase": 29,
+      "phase_title": "Heap Patterns",
+      "tutorials": [
+        {
+          "id": "top-k-elements",
+          "sequence": 1,
+          "title": "\"Top K Elements — Heaps and Quickselect\"",
+          "path": "tutorials/phase-29/01-top-k-elements.md"
+        },
+        {
+          "id": "k-way-merge",
+          "sequence": 2,
+          "title": "\"K-Way Merge — Merging Sorted Streams\"",
+          "path": "tutorials/phase-29/02-k-way-merge.md"
+        },
+        {
+          "id": "two-heaps-tracking-the-running-median",
+          "sequence": 3,
+          "title": "\"Two Heaps — Tracking the Running Median\"",
+          "path": "tutorials/phase-29/03-two-heaps-tracking-the-running-median.md"
+        }
+      ]
+    },
+    {
+      "phase": 30,
+      "phase_title": "Tree Problem Patterns",
+      "tutorials": [
+        {
+          "id": "level-order-variants",
+          "sequence": 1,
+          "title": "\"Level-Order Variants — Zigzag, Right View, Depth\"",
+          "path": "tutorials/phase-30/01-level-order-variants.md"
+        },
+        {
+          "id": "root-to-leaf-path-sum",
+          "sequence": 2,
+          "title": "\"Root-to-Leaf and Path Sum Problems\"",
+          "path": "tutorials/phase-30/02-root-to-leaf-and-path-sum-problems.md"
+        },
+        {
+          "id": "tree-construction-from-traversals",
+          "sequence": 3,
+          "title": "\"Tree Construction from Traversals\"",
+          "path": "tutorials/phase-30/03-tree-construction-from-traversals.md"
+        },
+        {
+          "id": "bst-patterns-validate-kth-lca",
+          "sequence": 4,
+          "title": "\"BST Patterns — Validate, Kth, LCA\"",
+          "path": "tutorials/phase-30/04-bst-patterns-validate-kth-lca.md"
+        }
+      ]
+    },
+    {
+      "phase": 31,
+      "phase_title": "Graph Problem Patterns",
+      "tutorials": [
+        {
+          "id": "bfs-patterns-shortest-path-multi-source",
+          "sequence": 1,
+          "title": "\"BFS Patterns — Shortest Path and Multi-Source\"",
+          "path": "tutorials/phase-31/01-bfs-patterns-shortest-path-and-multi-source.md"
+        },
+        {
+          "id": "dfs-patterns-components-cycles-paths",
+          "sequence": 2,
+          "title": "\"DFS Patterns — Components, Cycles, Paths\"",
+          "path": "tutorials/phase-31/02-dfs-patterns-components-cycles-paths.md"
+        },
+        {
+          "id": "topological-sort-dependency-resolution",
+          "sequence": 3,
+          "title": "\"Topological Sort — Dependency Resolution\"",
+          "path": "tutorials/phase-31/03-topological-sort-dependency-resolution.md"
+        },
+        {
+          "id": "union-find-dynamic-connectivity",
+          "sequence": 4,
+          "title": "\"Union-Find — Dynamic Connectivity\"",
+          "path": "tutorials/phase-31/04-union-find-dynamic-connectivity.md"
+        }
+      ]
+    },
+    {
+      "phase": 32,
+      "phase_title": "Dynamic Programming Patterns",
+      "tutorials": [
+        {
+          "id": "take-or-not-take-dp",
+          "sequence": 1,
+          "title": "\"Take or Not Take — 0/1 Choice DP\"",
+          "path": "tutorials/phase-32/01-take-or-not-take.md"
+        },
+        {
+          "id": "infinite-supply-unbounded-dp",
+          "sequence": 2,
+          "title": "\"Infinite Supply — Unbounded Knapsack\"",
+          "path": "tutorials/phase-32/02-infinite-supply-unbounded-knapsack.md"
+        },
+        {
+          "id": "lis-and-variants",
+          "sequence": 3,
+          "title": "\"Longest Increasing Subsequence and Variants\"",
+          "path": "tutorials/phase-32/03-longest-increasing-subsequence-and-variants.md"
+        },
+        {
+          "id": "dp-on-strings",
+          "sequence": 4,
+          "title": "\"DP on Strings — Edit Distance, LCS, Palindromes\"",
+          "path": "tutorials/phase-32/04-dp-on-strings.md"
+        },
+        {
+          "id": "stocks-grids-state-machine-dp",
+          "sequence": 5,
+          "title": "\"Stocks, Grids, and State Machine DP\"",
+          "path": "tutorials/phase-32/05-stocks-grids-and-state-machine-dp.md"
+        }
+      ]
+    },
+    {
+      "phase": 33,
+      "phase_title": "Greedy and Data Structure Design",
+      "tutorials": [
+        {
+          "id": "greedy-scheduling-resource-allocation",
+          "sequence": 1,
+          "title": "\"Greedy Scheduling and Resource Allocation\"",
+          "path": "tutorials/phase-33/01-greedy-scheduling-and-resource-allocation.md"
+        },
+        {
+          "id": "greedy-strings-parentheses",
+          "sequence": 2,
+          "title": "\"Greedy on Strings and Parentheses\"",
+          "path": "tutorials/phase-33/02-greedy-on-strings-and-parentheses.md"
+        },
+        {
+          "id": "design-lru-cache",
+          "sequence": 3,
+          "title": "\"Design — LRU Cache\"",
+          "path": "tutorials/phase-33/03-design-lru-cache.md"
+        },
+        {
+          "id": "design-combining-structures",
+          "sequence": 4,
+          "title": "\"Design — Combining Simple Structures\"",
+          "path": "tutorials/phase-33/04-design-combining-simple-structures.md"
+        }
+      ]
     }
   ]
 }

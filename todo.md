@@ -12,22 +12,22 @@
 ### Code Execution
 - [x] Code editor panel (CodeMirror 6, JS + C syntax highlighting)
 - [x] JavaScript runner (sandboxed Web Worker)
-- [ ] C99 runner (WASM-based TCC compiler)
+- [x] C99 runner (Piston API / Docker)
 - [x] Output panel (stdout, stderr)
 - [x] Language tab switcher (JS / C99)
 
 ### Dynamic Visualizations
-- [ ] Canvas visualization panel with step-through controls (play/pause/step/speed)
-- [ ] Array visualizer (colored boxes, swap animations, index labels)
-- [ ] Linked list visualizer (nodes + arrows)
-- [ ] Tree visualizer (node diagrams, level-based layout)
-- [ ] Graph visualizer (vertices + edges, adjacency highlighting)
-- [ ] DP table visualizer (grid with fill animation)
-- [ ] Generic state annotation overlay (variable values, pointers)
+- [x] Canvas visualization panel with step-through controls (play/pause/step/speed)
+- [x] Array visualizer (colored boxes, swap animations, index labels)
+- [x] Linked list visualizer (nodes + arrows)
+- [x] Tree visualizer (node diagrams, level-based layout)
+- [x] Graph visualizer (vertices + edges, adjacency highlighting)
+- [x] DP table visualizer (grid with fill animation)
+- [x] Generic state annotation overlay (variable values, pointers)
 
 ### Layout
 - [x] Resizable panels (content / visualization / code+output)
-- [ ] Responsive design for smaller screens
+- [x] Responsive design for smaller screens
 
 ---
 
@@ -201,53 +201,53 @@
 ## DSA Patterns
 
 ## Phase 25 — Array Scanning Patterns
-- [ ] 01 — Prefix Sum — Range Queries in O(1)
-- [ ] 02 — Sliding Window — Fixed Size
-- [ ] 03 — Sliding Window — Variable Size
-- [ ] 04 — Two Pointers — Converging and Partitioning
+- [x] 01 — Prefix Sum — Range Queries in O(1)
+- [x] 02 — Sliding Window — Fixed Size
+- [x] 03 — Sliding Window — Variable Size
+- [x] 04 — Two Pointers — Converging and Partitioning
 
 ## Phase 26 — Linked List Patterns
-- [ ] 01 — Fast and Slow Pointers — Cycles and Midpoints
-- [ ] 02 — In-Place Linked List Reversal
-- [ ] 03 — Cyclic Sort — Numbers in Their Home Index
+- [x] 01 — Fast and Slow Pointers — Cycles and Midpoints
+- [x] 02 — In-Place Linked List Reversal
+- [x] 03 — Cyclic Sort — Numbers in Their Home Index
 
 ## Phase 27 — Interval and Matrix Patterns
-- [ ] 01 — Overlapping Intervals — Merge, Insert, Schedule
-- [ ] 02 — Matrix Traversal — Spiral, Rotate, Zeroes
-- [ ] 03 — Matrix Search and Flood Fill
+- [x] 01 — Overlapping Intervals — Merge, Insert, Schedule
+- [x] 02 — Matrix Traversal — Spiral, Rotate, Zeroes
+- [x] 03 — Matrix Search and Flood Fill
 
 ## Phase 28 — Binary Search and Stack Patterns
-- [ ] 01 — Modified Binary Search — Rotated Arrays
-- [ ] 02 — Binary Search on the Answer Space
-- [ ] 03 — Monotonic Stack — Next Greater Element
-- [ ] 04 — Bitwise XOR — Finding the Odd One Out
+- [x] 01 — Modified Binary Search — Rotated Arrays
+- [x] 02 — Binary Search on the Answer Space
+- [x] 03 — Monotonic Stack — Next Greater Element
+- [x] 04 — Bitwise XOR — Finding the Odd One Out
 
 ## Phase 29 — Heap Patterns
-- [ ] 01 — Top K Elements — Heaps and Quickselect
-- [ ] 02 — K-Way Merge — Merging Sorted Streams
-- [ ] 03 — Two Heaps — Tracking the Running Median
+- [x] 01 — Top K Elements — Heaps and Quickselect
+- [x] 02 — K-Way Merge — Merging Sorted Streams
+- [x] 03 — Two Heaps — Tracking the Running Median
 
 ## Phase 30 — Tree Problem Patterns
-- [ ] 01 — Level-Order Variants — Zigzag, Right View, Depth
-- [ ] 02 — Root-to-Leaf and Path Sum Problems
-- [ ] 03 — Tree Construction from Traversals
-- [ ] 04 — BST Patterns — Validate, Kth, LCA
+- [x] 01 — Level-Order Variants — Zigzag, Right View, Depth
+- [x] 02 — Root-to-Leaf and Path Sum Problems
+- [x] 03 — Tree Construction from Traversals
+- [x] 04 — BST Patterns — Validate, Kth, LCA
 
 ## Phase 31 — Graph Problem Patterns
-- [ ] 01 — BFS Patterns — Shortest Path and Multi-Source
-- [ ] 02 — DFS Patterns — Components, Cycles, Paths
-- [ ] 03 — Topological Sort — Dependency Resolution
-- [ ] 04 — Union-Find — Dynamic Connectivity
+- [x] 01 — BFS Patterns — Shortest Path and Multi-Source
+- [x] 02 — DFS Patterns — Components, Cycles, Paths
+- [x] 03 — Topological Sort — Dependency Resolution
+- [x] 04 — Union-Find — Dynamic Connectivity
 
 ## Phase 32 — Dynamic Programming Patterns
-- [ ] 01 — Take or Not Take — 0/1 Choice DP
-- [ ] 02 — Infinite Supply — Unbounded Knapsack
-- [ ] 03 — Longest Increasing Subsequence and Variants
-- [ ] 04 — DP on Strings — Edit Distance, LCS, Palindromes
-- [ ] 05 — Stocks, Grids, and State Machine DP
+- [x] 01 — Take or Not Take — 0/1 Choice DP
+- [x] 02 — Infinite Supply — Unbounded Knapsack
+- [x] 03 — Longest Increasing Subsequence and Variants
+- [x] 04 — DP on Strings — Edit Distance, LCS, Palindromes
+- [x] 05 — Stocks, Grids, and State Machine DP
 
 ## Phase 33 — Greedy and Data Structure Design
-- [ ] 01 — Greedy Scheduling and Resource Allocation
-- [ ] 02 — Greedy on Strings and Parentheses
-- [ ] 03 — Design — LRU Cache
-- [ ] 04 — Design — Combining Simple Structures
+- [x] 01 — Greedy Scheduling and Resource Allocation
+- [x] 02 — Greedy on Strings and Parentheses
+- [x] 03 — Design — LRU Cache
+- [x] 04 — Design — Combining Simple Structures
