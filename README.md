@@ -21,7 +21,9 @@ Each tutorial follows a consistent structure:
 
 ## Curriculum
 
-25 phases, 115 tutorials.
+34 phases, 149 tutorials.
+
+### Foundations (Phases 00–24)
 
 | Phase | Topic | Tutorials |
 |-------|-------|-----------|
@@ -51,28 +53,76 @@ Each tutorial follows a consistent structure:
 | 23 | Algorithm Design Paradigms Review | 3 |
 | 24 | Mastery Capstone Projects | 4 |
 
+### DSA Patterns (Phases 25–33)
+
+Pattern-focused tutorials for interview preparation, building on the foundations.
+
+| Phase | Topic | Tutorials |
+|-------|-------|-----------|
+| 25 | Array Scanning Patterns (Prefix Sum, Sliding Window, Two Pointers) | 4 |
+| 26 | Linked List Patterns (Fast/Slow, Reversal, Cyclic Sort) | 3 |
+| 27 | Interval and Matrix Patterns | 3 |
+| 28 | Binary Search and Stack Patterns (Monotonic Stack, XOR) | 4 |
+| 29 | Heap Patterns (Top K, K-Way Merge, Two Heaps) | 3 |
+| 30 | Tree Problem Patterns (Level-Order, Paths, Construction, BST) | 4 |
+| 31 | Graph Problem Patterns (BFS, DFS, Topo Sort, Union-Find) | 4 |
+| 32 | Dynamic Programming Patterns (Knapsack, LIS, Strings, Stocks) | 5 |
+| 33 | Greedy and Data Structure Design (LRU Cache, Min Stack) | 4 |
+
+## Interactive Visualizations
+
+Every tutorial includes an interactive canvas visualization with step-through controls:
+
+- **Play / Pause / Step Forward / Step Back / Reset** — Walk through algorithms at your own pace
+- **Speed slider** — 0.5x to 3x playback speed
+- **5 visualizer types:**
+  - **Array** — Colored boxes, swap arrows, sliding windows, pointer labels
+  - **Linked List** — Nodes with arrows, cycle detection, reversal animation
+  - **Tree** — Level-based layout, path highlighting, BST validation ranges
+  - **Graph** — Vertices and edges, BFS/DFS wavefronts, component coloring
+  - **DP Table** — Grid cells with dependency arrows and fill animation
+
 ## Project structure
 
 ```
 dsa/
 ├── README.md
-├── CLAUDE.md              # Teaching philosophy & content rules
+├── LICENSE                # GNU AGPL v3
 ├── docker-compose.yml     # Piston C99 execution engine
 ├── todo.md                # Progress tracker (checklist)
 ├── tutorials/
 │   ├── phase-00/          # Thinking Like a Programmer
 │   ├── phase-01/          # Your First Code
 │   ├── ...
-│   └── phase-24/          # Mastery Capstone Projects
+│   └── phase-33/          # Greedy and Data Structure Design
+├── scripts/
+│   └── build-index.js     # Generate tutorial-index.json
 └── frontend/
     └── src/
-        ├── components/    # SolidJS UI components
-        ├── pages/         # Landing + tutorial browser
+        ├── components/
+        │   ├── viz-panel.jsx      # Visualization canvas + controls
+        │   ├── code-panel.jsx     # CodeMirror 6 editor
+        │   ├── code-workspace.jsx # Language tabs + runner
+        │   ├── output-panel.jsx   # stdout/stderr display
+        │   ├── sidebar.jsx        # Phase/tutorial navigation
+        │   └── tutorial-content.jsx
+        ├── pages/
+        │   ├── landing.jsx        # Home page
+        │   └── tutorial-browser.jsx # Main layout
         ├── lib/
-        │   ├── tutorials.js   # Tutorial fetch & cache
-        │   ├── markdown.js    # Custom markdown renderer
-        │   └── c-runner.js    # C99 execution (provider-based)
-        └── state.js           # Global signals (theme, nav, language)
+        │   ├── tutorials.js       # Tutorial fetch & cache
+        │   ├── markdown.js        # Custom markdown renderer
+        │   ├── c-runner.js        # C99 execution (provider-based)
+        │   └── viz/               # Visualization renderers
+        │       ├── array-viz.js
+        │       ├── linkedlist-viz.js
+        │       ├── tree-viz.js
+        │       ├── graph-viz.js
+        │       ├── dp-viz.js
+        │       ├── colors.js      # Theme-aware color palette
+        │       ├── draw-utils.js  # Shared drawing primitives
+        │       └── viz-data.js    # Auto-generated demo data
+        └── state.js               # Global signals (theme, nav, language)
 ```
 
 ## Running the web app
@@ -83,7 +133,7 @@ npm install
 npm run dev
 ```
 
-This starts the SolidJS dev server at `http://localhost:5173`. The app includes a sidebar for navigating phases/tutorials, a markdown renderer, code editor, and output panel.
+This starts the SolidJS dev server at `http://localhost:5174`. The app includes a sidebar for navigating phases/tutorials, a markdown renderer, code editor with syntax highlighting, output panel, and interactive visualizations.
 
 To build for production:
 ```bash
@@ -154,7 +204,12 @@ gcc -std=c99 -Wall -o program program.c && ./program
 - **Two languages.** JavaScript for accessibility, C99 for depth (pointers, memory, manual management).
 - **Why, not just what.** Every algorithm includes the reasoning behind design decisions.
 - **Real-world connections.** Hospital ERs for priority queues, libraries for binary search, social networks for graphs.
+- **Visual learning.** Every algorithm has an interactive step-through visualization.
 
 ## Progress
 
 Track completion in [todo.md](todo.md).
+
+## License
+
+This project is licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
