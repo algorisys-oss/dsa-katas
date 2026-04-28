@@ -516,7 +516,7 @@ countBySign(numbers, len, &pos, &neg, &zer);
 // &pos means "address of pos" — the function writes to that address
 ```
 
-We'll explain pointers fully in Phase 06. For now, just follow the pattern: `&variable` passes the address, `*variable` inside the function accesses the value at that address.
+We'll explain pointers fully in Phase 09. For now, just follow the pattern: `&variable` passes the address, `*variable` inside the function accesses the value at that address.
 
 ### One pass vs multiple passes
 

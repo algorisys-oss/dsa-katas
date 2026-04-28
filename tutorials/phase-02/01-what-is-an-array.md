@@ -227,7 +227,7 @@ int main(void) {
     /* --- KEY DIFFERENCE: FIXED SIZE --- */
     /* In C, array size is fixed at creation. You cannot add or remove   */
     /* elements. To "grow" an array, you need dynamic memory (malloc),   */
-    /* which we'll cover in Phase 06 with linked lists.                  */
+    /* which we'll cover in Phase 09 with linked lists.                  */
 
     /* This array has room for 10 ints, but we only use some of them */
     int buffer[10] = {0};

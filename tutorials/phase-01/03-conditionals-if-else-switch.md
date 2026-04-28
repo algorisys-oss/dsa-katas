@@ -272,7 +272,7 @@ Day 9: Invalid day
 - **Booleans are integers:** `0` is false, anything non-zero is true. `printf` prints `0` or `1` for comparison results.
 - **`&&`** (AND), **`||`** (OR), **`!`** (NOT) — same symbols as JavaScript.
 - **`char` for single characters** — note single quotes `'A'` for a char, double quotes `"Monday"` for a string.
-- **`const char*`** for returning strings from functions — we'll explain pointers fully in Phase 06. For now, just follow the pattern.
+- **`const char*`** for returning strings from functions — we'll explain pointers fully in Phase 09. For now, just follow the pattern.
 
 ## Explanation
 

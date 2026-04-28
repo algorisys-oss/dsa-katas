@@ -99,7 +99,7 @@ function hasPairSumBrute(arr, target) {
 // O(n) — LINEAR: Use a Set for instant lookup
 // A Set is a collection that stores unique values and can
 // quickly check if a value exists. We'll build our own in
-// Phase 09 — for now, just know it works like a checklist.
+// Phase 12 — for now, just know it works like a checklist.
 // ============================================================
 
 function hasPairSumSet(arr, target) {
@@ -246,7 +246,7 @@ function allPairSums(arr) {
     return pairs;
 }
 
-// Bubble sort preview (we'll study this in Phase 04)
+// Bubble sort preview (we'll study this in Phase 07)
 function bubbleSort(arr) {
     const a = [...arr];
     let swaps = 0;
@@ -564,15 +564,15 @@ Some problems genuinely require O(n²) or worse. The art of algorithms is findin
 
 **"I'll just use the O(n²) version since it's simpler."** For learning, yes — start simple. But in practice, the simple version can be unusably slow. The pair-sum O(n²) approach fails for 100,000 elements. The O(n) approach handles it in milliseconds. Always consider: how big will my data get?
 
-**"The O(n) pair-sum uses a Set — that's cheating."** It's not cheating — it's the fundamental technique of using the right data structure. A Set provides O(1) lookup, which is what makes the overall algorithm O(n). We'll build our own hash-based set in Phase 09.
+**"The O(n) pair-sum uses a Set — that's cheating."** It's not cheating — it's the fundamental technique of using the right data structure. A Set provides O(1) lookup, which is what makes the overall algorithm O(n). We'll build our own hash-based set in Phase 12.
 
-**"What about O(n log n)?"** That's between O(n) and O(n²). You'll see it when we learn merge sort and quicksort in Phase 08. For the pair-sum problem, sorting the array first gives an O(n log n) solution — better than O(n²) but not as good as the set approach.
+**"What about O(n log n)?"** That's between O(n) and O(n²). You'll see it when we learn merge sort and quicksort in Phase 11. For the pair-sum problem, sorting the array first gives an O(n log n) solution — better than O(n²) but not as good as the set approach.
 
 ## Tips
 
 - **When you see nested loops, think "can I avoid the inner loop?"** The answer is often yes, using a set, hash map, or sorted data.
 - **Build intuition by counting.** Before analyzing Big-O formally, just count operations for n=10 and n=100. If the count goes from 100 to 10,000, that's quadratic.
-- **The examples in this tutorial will return.** Pair-sum appears in Phase 09 (hash tables). Bubble sort appears in Phase 04 (sorting). Reverse appears in Phase 06 (linked lists). Each time, we'll deepen the understanding.
+- **The examples in this tutorial will return.** Pair-sum appears in Phase 12 (hash tables). Bubble sort appears in Phase 07 (sorting). Reverse appears in Phase 09 (linked lists). Each time, we'll deepen the understanding.
 - Next: space complexity — because time isn't the only resource algorithms consume.
 
 ## Practice Exercises

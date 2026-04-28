@@ -403,7 +403,7 @@ Understanding the manual version means you know the true cost of these operation
 
 - **Prefer end operations when possible.** If order doesn't matter, swap the element to delete with the last element and remove from the end — this avoids all shifting.
 - **The shift direction rule:** Insert shifts right-to-left. Delete shifts left-to-right. This mirrors the swap lesson: save data before overwriting.
-- **This is why other data structures exist.** Arrays are great for access but expensive for insertion/deletion in the middle. Linked lists (Phase 06) solve this — but at a different cost. No data structure is perfect for everything.
+- **This is why other data structures exist.** Arrays are great for access but expensive for insertion/deletion in the middle. Linked lists (Phase 09) solve this — but at a different cost. No data structure is perfect for everything.
 - Next: we'll formalize these "costs" with Big-O notation — a way to measure and compare algorithm efficiency.
 
 ## Practice Exercises

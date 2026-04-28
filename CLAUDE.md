@@ -142,20 +142,26 @@ Every algorithm and data structure tutorial includes an interactive canvas visua
 
 ## Curriculum Structure
 
-25 phases, 115 tutorials total. See `todo.md` for the complete checklist.
+37 phases, 166 tutorials total. See `todo.md` for the complete checklist.
 
 | Phases | Focus Area |
 |--------|-----------|
 | 00 | Thinking Like a Programmer |
 | 01 | Your First Code |
-| 02-03 | Arrays, Complexity, Searching |
-| 04-05 | Basic Sorting, Recursion |
-| 06-07 | Linked Lists, Stacks & Queues |
-| 08-09 | Efficient Sorting, Hash Tables |
-| 10-13 | Trees (Binary, BST, Heaps, Balanced) |
-| 14-16 | Graphs (Foundations, Shortest Paths, Advanced) |
-| 17 | Backtracking |
-| 18-19 | Dynamic Programming |
-| 20 | Greedy Algorithms |
-| 21-22 | Tries, Strings, Advanced Structures |
-| 23-24 | Paradigm Review, Capstone Projects |
+| 02 | Arrays and Complexity |
+| 03 | Strings Foundations |
+| 04 | Searching |
+| 05 | Bit Manipulation |
+| 06 | Math for DSA |
+| 07 | Basic Sorting |
+| 08 | Recursion |
+| 09-10 | Linked Lists, Stacks & Queues |
+| 11-12 | Efficient Sorting, Hash Tables |
+| 13-16 | Trees (Foundations, BST, Heaps, Balanced) |
+| 17-19 | Graphs (Foundations, Shortest Paths, Advanced) |
+| 20 | Backtracking |
+| 21-22 | Dynamic Programming |
+| 23 | Greedy Algorithms |
+| 24-25 | Tries, String Algorithms, Advanced Structures |
+| 26-27 | Paradigm Review, Capstone Projects |
+| 28-36 | Pattern Library (Arrays, Linked Lists, Intervals, Search/Stack, Heaps, Trees, Graphs, DP, Greedy/Design) |

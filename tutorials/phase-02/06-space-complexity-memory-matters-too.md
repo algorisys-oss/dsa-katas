@@ -57,7 +57,7 @@ FUNCTION reverseInPlace(numbers)
         SET left ← left + 1
         SET right ← right - 1
 
-// APPROACH 3: Using recursion (preview of Phase 05)
+// APPROACH 3: Using recursion (preview of Phase 08)
 // Time: O(n), Space: O(n) — the call stack uses n frames
 FUNCTION reverseRecursive(numbers, left, right)
     IF left ≥ right
@@ -135,7 +135,7 @@ function reverseNew(arr) {
 
 // Remove duplicates using a Set
 // A Set is a collection that stores unique values and can quickly check if
-// a value exists. We'll build our own in Phase 09 — for now, just know it
+// a value exists. We'll build our own in Phase 12 — for now, just know it
 // works like a checklist.
 function removeDuplicates(arr) {
     const seen = new Set();
@@ -154,7 +154,7 @@ function removeDuplicates(arr) {
 // Frequency count using a Map
 // A Map is like a Set, but each entry also stores a value alongside the key.
 // Think of it as a dictionary: look up a word (key) and get its definition (value).
-// We'll explore Maps fully in Phase 09.
+// We'll explore Maps fully in Phase 12.
 function frequencyCount(arr) {
     const freq = new Map();
 
@@ -563,7 +563,7 @@ This technique appears constantly: in-place filtering, removing duplicates from 
 
 ### Hidden space: the call stack
 
-Recursive functions (which we'll study in Phase 05) use space on the **call stack** — each recursive call adds a frame. A recursive reverse with n calls uses O(n) stack space, even though it creates no arrays. This hidden cost is important and often overlooked.
+Recursive functions (which we'll study in Phase 08) use space on the **call stack** — each recursive call adds a frame. A recursive reverse with n calls uses O(n) stack space, even though it creates no arrays. This hidden cost is important and often overlooked.
 
 ## Caution
 
@@ -580,7 +580,7 @@ Recursive functions (which we'll study in Phase 05) use space on the **call stac
 - **State both complexities.** From now on, when you analyze an algorithm, always say "O(n) time, O(1) space" — not just "O(n)."
 - **Prefer in-place when possible, out-of-place when needed.** Default to not creating extra structures. But if preserving the original matters, don't hesitate to use extra space.
 - **The read-write pointer technique is your friend.** It turns many O(n)-space algorithms into O(1)-space. Practice it until it's natural.
-- **Phase 02 is complete!** You now understand arrays and complexity analysis. In Phase 03, we'll apply this knowledge to searching — finding elements efficiently. Linear search is O(n). Binary search is O(log n). The difference will blow your mind.
+- **Phase 02 is complete!** You now understand arrays and complexity analysis. In Phase 04, we'll apply this knowledge to searching — finding elements efficiently. Linear search is O(n). Binary search is O(log n). The difference will blow your mind.
 
 ## Practice Exercises
 

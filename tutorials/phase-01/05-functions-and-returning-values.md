@@ -50,7 +50,7 @@ PROCEDURE printLine(length)
         SET line ← line + "-"
     PRINT line
 
-// Functions can call themselves — we'll explore this deeply in Phase 05
+// Functions can call themselves — we'll explore this deeply in Phase 08
 FUNCTION factorial(n)
     IF n ≤ 1
         RETURN 1

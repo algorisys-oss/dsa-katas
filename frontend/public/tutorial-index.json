@@ -69,6 +69,12 @@
           "sequence": 5,
           "title": "Functions and Returning Values",
           "path": "tutorials/phase-01/05-functions-and-returning-values.md"
+        },
+        {
+          "id": "pattern-printing-with-nested-loops",
+          "sequence": 6,
+          "title": "Pattern Printing with Nested Loops",
+          "path": "tutorials/phase-01/06-pattern-printing-with-nested-loops.md"
         }
       ]
     },
@@ -116,973 +122,1099 @@
     },
     {
       "phase": 3,
+      "phase_title": "Strings Foundations",
+      "tutorials": [
+        {
+          "id": "strings-as-character-arrays",
+          "sequence": 1,
+          "title": "Strings as Character Arrays",
+          "path": "tutorials/phase-03/01-strings-as-character-arrays.md"
+        },
+        {
+          "id": "string-reversal-and-palindromes",
+          "sequence": 2,
+          "title": "String Reversal and Palindromes",
+          "path": "tutorials/phase-03/02-string-reversal-and-palindromes.md"
+        },
+        {
+          "id": "anagrams-and-character-frequency",
+          "sequence": 3,
+          "title": "Anagrams and Character Frequency",
+          "path": "tutorials/phase-03/03-anagrams-and-character-frequency.md"
+        },
+        {
+          "id": "substrings-and-subsequences",
+          "sequence": 4,
+          "title": "Substrings and Subsequences",
+          "path": "tutorials/phase-03/04-substrings-and-subsequences.md"
+        }
+      ]
+    },
+    {
+      "phase": 4,
       "phase_title": "Searching",
       "tutorials": [
         {
           "id": "linear-search",
           "sequence": 1,
           "title": "Linear Search",
-          "path": "tutorials/phase-03/01-linear-search.md"
+          "path": "tutorials/phase-04/01-linear-search.md"
         },
         {
           "id": "binary-search-on-sorted-arrays",
           "sequence": 2,
           "title": "Binary Search on Sorted Arrays",
-          "path": "tutorials/phase-03/02-binary-search-on-sorted-arrays.md"
+          "path": "tutorials/phase-04/02-binary-search-on-sorted-arrays.md"
         },
         {
           "id": "binary-search-variants",
           "sequence": 3,
           "title": "Binary Search Variants — First, Last, Closest",
-          "path": "tutorials/phase-03/03-binary-search-variants.md"
+          "path": "tutorials/phase-04/03-binary-search-variants.md"
         },
         {
           "id": "two-pointer-technique",
           "sequence": 4,
           "title": "Two Pointer Technique",
-          "path": "tutorials/phase-03/04-two-pointer-technique.md"
+          "path": "tutorials/phase-04/04-two-pointer-technique.md"
         }
       ]
     },
     {
-      "phase": 4,
+      "phase": 5,
+      "phase_title": "Bit Manipulation",
+      "tutorials": [
+        {
+          "id": "bits-and-binary-representation",
+          "sequence": 1,
+          "title": "Bits and Binary Representation",
+          "path": "tutorials/phase-05/01-bits-and-binary-representation.md"
+        },
+        {
+          "id": "bitwise-operators",
+          "sequence": 2,
+          "title": "Bitwise Operators — AND, OR, XOR, NOT, Shifts",
+          "path": "tutorials/phase-05/02-bitwise-operators.md"
+        },
+        {
+          "id": "set-clear-toggle-test-a-bit",
+          "sequence": 3,
+          "title": "Set, Clear, Toggle, and Test a Bit",
+          "path": "tutorials/phase-05/03-set-clear-toggle-test-a-bit.md"
+        },
+        {
+          "id": "classic-bit-tricks",
+          "sequence": 4,
+          "title": "Classic Bit Tricks — Counting, Power of Two, Single Number",
+          "path": "tutorials/phase-05/04-classic-bit-tricks.md"
+        }
+      ]
+    },
+    {
+      "phase": 6,
+      "phase_title": "Math for DSA",
+      "tutorials": [
+        {
+          "id": "gcd-and-lcm",
+          "sequence": 1,
+          "title": "GCD and LCM — Euclid's Algorithm",
+          "path": "tutorials/phase-06/01-gcd-and-lcm.md"
+        },
+        {
+          "id": "prime-numbers-and-primality",
+          "sequence": 2,
+          "title": "Prime Numbers and Primality Tests",
+          "path": "tutorials/phase-06/02-prime-numbers-and-primality.md"
+        },
+        {
+          "id": "sieve-of-eratosthenes",
+          "sequence": 3,
+          "title": "Sieve of Eratosthenes",
+          "path": "tutorials/phase-06/03-sieve-of-eratosthenes.md"
+        },
+        {
+          "id": "modular-arithmetic-and-fast-exponentiation",
+          "sequence": 4,
+          "title": "Modular Arithmetic and Fast Exponentiation",
+          "path": "tutorials/phase-06/04-modular-arithmetic-and-fast-exponentiation.md"
+        }
+      ]
+    },
+    {
+      "phase": 7,
       "phase_title": "Basic Sorting",
       "tutorials": [
         {
           "id": "why-sorting-matters",
           "sequence": 1,
           "title": "Why Sorting Matters",
-          "path": "tutorials/phase-04/01-why-sorting-matters.md"
+          "path": "tutorials/phase-07/01-why-sorting-matters.md"
         },
         {
           "id": "bubble-sort",
           "sequence": 2,
           "title": "Bubble Sort",
-          "path": "tutorials/phase-04/02-bubble-sort.md"
+          "path": "tutorials/phase-07/02-bubble-sort.md"
         },
         {
           "id": "selection-sort",
           "sequence": 3,
           "title": "Selection Sort",
-          "path": "tutorials/phase-04/03-selection-sort.md"
+          "path": "tutorials/phase-07/03-selection-sort.md"
         },
         {
           "id": "insertion-sort",
           "sequence": 4,
           "title": "Insertion Sort",
-          "path": "tutorials/phase-04/04-insertion-sort.md"
+          "path": "tutorials/phase-07/04-insertion-sort.md"
         },
         {
           "id": "comparing-simple-sorts",
           "sequence": 5,
           "title": "Comparing Simple Sorts — When to Use Which",
-          "path": "tutorials/phase-04/05-comparing-simple-sorts.md"
+          "path": "tutorials/phase-07/05-comparing-simple-sorts.md"
         }
       ]
     },
     {
-      "phase": 5,
+      "phase": 8,
       "phase_title": "Recursion",
       "tutorials": [
         {
           "id": "what-is-recursion",
           "sequence": 1,
           "title": "What Is Recursion — The Call Stack",
-          "path": "tutorials/phase-05/01-what-is-recursion-the-call-stack.md"
+          "path": "tutorials/phase-08/01-what-is-recursion-the-call-stack.md"
         },
         {
           "id": "factorial-and-fibonacci",
           "sequence": 2,
           "title": "Factorial and Fibonacci",
-          "path": "tutorials/phase-05/02-factorial-and-fibonacci.md"
+          "path": "tutorials/phase-08/02-factorial-and-fibonacci.md"
         },
         {
           "id": "recursion-on-arrays",
           "sequence": 3,
           "title": "Recursion on Arrays — Sum, Max, Reverse",
-          "path": "tutorials/phase-05/03-recursion-on-arrays.md"
+          "path": "tutorials/phase-08/03-recursion-on-arrays.md"
         },
         {
           "id": "recursion-vs-iteration",
           "sequence": 4,
           "title": "Recursion vs Iteration — Tradeoffs",
-          "path": "tutorials/phase-05/04-recursion-vs-iteration.md"
+          "path": "tutorials/phase-08/04-recursion-vs-iteration.md"
         },
         {
           "id": "tail-recursion-and-stack-overflow",
           "sequence": 5,
           "title": "Tail Recursion and Stack Overflow",
-          "path": "tutorials/phase-05/05-tail-recursion-and-stack-overflow.md"
+          "path": "tutorials/phase-08/05-tail-recursion-and-stack-overflow.md"
         }
       ]
     },
     {
-      "phase": 6,
+      "phase": 9,
       "phase_title": "Linked Lists",
       "tutorials": [
         {
           "id": "what-is-a-linked-list",
           "sequence": 1,
           "title": "Nodes and Pointers — What Is a Linked List",
-          "path": "tutorials/phase-06/01-nodes-and-pointers-what-is-a-linked-list.md"
+          "path": "tutorials/phase-09/01-nodes-and-pointers-what-is-a-linked-list.md"
         },
         {
           "id": "singly-linked-list",
           "sequence": 2,
           "title": "Singly Linked List — Insert, Delete, Search",
-          "path": "tutorials/phase-06/02-singly-linked-list-insert-delete-search.md"
+          "path": "tutorials/phase-09/02-singly-linked-list-insert-delete-search.md"
         },
         {
           "id": "doubly-linked-list",
           "sequence": 3,
           "title": "Doubly Linked List",
-          "path": "tutorials/phase-06/03-doubly-linked-list.md"
+          "path": "tutorials/phase-09/03-doubly-linked-list.md"
         },
         {
           "id": "circular-linked-list",
           "sequence": 4,
           "title": "Circular Linked List",
-          "path": "tutorials/phase-06/04-circular-linked-list.md"
+          "path": "tutorials/phase-09/04-circular-linked-list.md"
         },
         {
           "id": "arrays-vs-linked-lists",
           "sequence": 5,
           "title": "Arrays vs Linked Lists — The Real Tradeoffs",
-          "path": "tutorials/phase-06/05-arrays-vs-linked-lists.md"
+          "path": "tutorials/phase-09/05-arrays-vs-linked-lists.md"
         }
       ]
     },
     {
-      "phase": 7,
+      "phase": 10,
       "phase_title": "Stacks and Queues",
       "tutorials": [
         {
           "id": "stack-lifo",
           "sequence": 1,
           "title": "The Stack — LIFO Principle",
-          "path": "tutorials/phase-07/01-the-stack-lifo-principle.md"
+          "path": "tutorials/phase-10/01-the-stack-lifo-principle.md"
         },
         {
           "id": "stack-implementation",
           "sequence": 2,
           "title": "Stack Implementation — Array and Linked List",
-          "path": "tutorials/phase-07/02-stack-implementation-array-and-linked-list.md"
+          "path": "tutorials/phase-10/02-stack-implementation-array-and-linked-list.md"
         },
         {
           "id": "queue-fifo",
           "sequence": 3,
           "title": "The Queue — FIFO Principle",
-          "path": "tutorials/phase-07/03-the-queue-fifo-principle.md"
+          "path": "tutorials/phase-10/03-the-queue-fifo-principle.md"
         },
         {
           "id": "queue-implementation",
           "sequence": 4,
           "title": "Queue Implementation — Array and Linked List",
-          "path": "tutorials/phase-07/04-queue-implementation-array-and-linked-list.md"
+          "path": "tutorials/phase-10/04-queue-implementation-array-and-linked-list.md"
         },
         {
           "id": "stack-queue-applications",
           "sequence": 5,
           "title": "Applications — Balanced Parentheses, BFS Preview",
-          "path": "tutorials/phase-07/05-applications-balanced-parentheses-bfs-preview.md"
+          "path": "tutorials/phase-10/05-applications-balanced-parentheses-bfs-preview.md"
         }
       ]
     },
     {
-      "phase": 8,
+      "phase": 11,
       "phase_title": "Efficient Sorting",
       "tutorials": [
         {
           "id": "divide-and-conquer",
           "sequence": 1,
           "title": "Divide and Conquer — The Idea",
-          "path": "tutorials/phase-08/01-divide-and-conquer-the-idea.md"
+          "path": "tutorials/phase-11/01-divide-and-conquer-the-idea.md"
         },
         {
           "id": "merge-sort",
           "sequence": 2,
           "title": "Merge Sort",
-          "path": "tutorials/phase-08/02-merge-sort.md"
+          "path": "tutorials/phase-11/02-merge-sort.md"
         },
         {
           "id": "quicksort",
           "sequence": 3,
           "title": "Quicksort and Partition",
-          "path": "tutorials/phase-08/03-quicksort-and-partition.md"
+          "path": "tutorials/phase-11/03-quicksort-and-partition.md"
         },
         {
           "id": "quicksort-pivot-strategies",
           "sequence": 4,
           "title": "Quicksort Pivot Strategies",
-          "path": "tutorials/phase-08/04-quicksort-pivot-strategies.md"
+          "path": "tutorials/phase-11/04-quicksort-pivot-strategies.md"
         },
         {
           "id": "counting-sort-and-radix-sort",
           "sequence": 5,
           "title": "Counting Sort and Radix Sort",
-          "path": "tutorials/phase-08/05-counting-sort-and-radix-sort.md"
+          "path": "tutorials/phase-11/05-counting-sort-and-radix-sort.md"
         }
       ]
     },
     {
-      "phase": 9,
+      "phase": 12,
       "phase_title": "Hash Tables",
       "tutorials": [
         {
           "id": "what-is-hashing-keys-to-indices",
           "sequence": 1,
           "title": "What Is Hashing — Keys to Indices",
-          "path": "tutorials/phase-09/01-what-is-hashing-keys-to-indices.md"
+          "path": "tutorials/phase-12/01-what-is-hashing-keys-to-indices.md"
         },
         {
           "id": "hash-functions-properties-and-design",
           "sequence": 2,
           "title": "Hash Functions — Properties and Design",
-          "path": "tutorials/phase-09/02-hash-functions-properties-and-design.md"
+          "path": "tutorials/phase-12/02-hash-functions-properties-and-design.md"
         },
         {
           "id": "collision-handling-chaining",
           "sequence": 3,
           "title": "Collision Handling — Chaining",
-          "path": "tutorials/phase-09/03-collision-handling-chaining.md"
+          "path": "tutorials/phase-12/03-collision-handling-chaining.md"
         },
         {
           "id": "collision-handling-open-addressing",
           "sequence": 4,
           "title": "Collision Handling — Open Addressing",
-          "path": "tutorials/phase-09/04-collision-handling-open-addressing.md"
+          "path": "tutorials/phase-12/04-collision-handling-open-addressing.md"
         },
         {
           "id": "hash-table-full-implementation",
           "sequence": 5,
           "title": "Hash Table — Full Implementation and Analysis",
-          "path": "tutorials/phase-09/05-hash-table-full-implementation-and-analysis.md"
+          "path": "tutorials/phase-12/05-hash-table-full-implementation-and-analysis.md"
         }
       ]
     },
     {
-      "phase": 10,
+      "phase": 13,
       "phase_title": "Trees Foundations",
       "tutorials": [
         {
           "id": "what-is-a-tree-terminology-and-properties",
           "sequence": 1,
           "title": "What Is a Tree — Terminology and Properties",
-          "path": "tutorials/phase-10/01-what-is-a-tree-terminology-and-properties.md"
+          "path": "tutorials/phase-13/01-what-is-a-tree-terminology-and-properties.md"
         },
         {
           "id": "binary-tree-node-structure-and-construction",
           "sequence": 2,
           "title": "Binary Tree — Node Structure and Construction",
-          "path": "tutorials/phase-10/02-binary-tree-node-structure-and-construction.md"
+          "path": "tutorials/phase-13/02-binary-tree-node-structure-and-construction.md"
         },
         {
           "id": "tree-traversal-inorder-preorder-postorder",
           "sequence": 3,
           "title": "Tree Traversal — Inorder, Preorder, Postorder",
-          "path": "tutorials/phase-10/03-tree-traversal-inorder-preorder-postorder.md"
+          "path": "tutorials/phase-13/03-tree-traversal-inorder-preorder-postorder.md"
         },
         {
           "id": "level-order-traversal-bfs-on-trees",
           "sequence": 4,
           "title": "Level-Order Traversal (BFS on Trees)",
-          "path": "tutorials/phase-10/04-level-order-traversal-bfs-on-trees.md"
+          "path": "tutorials/phase-13/04-level-order-traversal-bfs-on-trees.md"
         },
         {
           "id": "tree-height-depth-and-size",
           "sequence": 5,
           "title": "Tree Height, Depth, and Size",
-          "path": "tutorials/phase-10/05-tree-height-depth-and-size.md"
+          "path": "tutorials/phase-13/05-tree-height-depth-and-size.md"
         }
       ]
     },
     {
-      "phase": 11,
+      "phase": 14,
       "phase_title": "Binary Search Trees",
       "tutorials": [
         {
           "id": "the-bst-property",
           "sequence": 1,
           "title": "The BST Property",
-          "path": "tutorials/phase-11/01-the-bst-property.md"
+          "path": "tutorials/phase-14/01-the-bst-property.md"
         },
         {
           "id": "bst-search-and-insert",
           "sequence": 2,
           "title": "BST Search and Insert",
-          "path": "tutorials/phase-11/02-bst-search-and-insert.md"
+          "path": "tutorials/phase-14/02-bst-search-and-insert.md"
         },
         {
           "id": "bst-delete-the-three-cases",
           "sequence": 3,
           "title": "BST Delete — The Three Cases",
-          "path": "tutorials/phase-11/03-bst-delete-the-three-cases.md"
+          "path": "tutorials/phase-14/03-bst-delete-the-three-cases.md"
         },
         {
           "id": "bst-degeneracy-why-balance-matters",
           "sequence": 4,
           "title": "BST Degeneracy — Why Balance Matters",
-          "path": "tutorials/phase-11/04-bst-degeneracy-why-balance-matters.md"
+          "path": "tutorials/phase-14/04-bst-degeneracy-why-balance-matters.md"
         }
       ]
     },
     {
-      "phase": 12,
+      "phase": 15,
       "phase_title": "Heaps and Priority Queues",
       "tutorials": [
         {
           "id": "what-is-a-heap-min-max",
           "sequence": 1,
           "title": "What Is a Heap — Min-Heap and Max-Heap",
-          "path": "tutorials/phase-12/01-what-is-a-heap-min-heap-and-max-heap.md"
+          "path": "tutorials/phase-15/01-what-is-a-heap-min-heap-and-max-heap.md"
         },
         {
           "id": "heap-operations-insert-and-extract",
           "sequence": 2,
           "title": "Heap Operations — Insert and Extract",
-          "path": "tutorials/phase-12/02-heap-operations-insert-and-extract.md"
+          "path": "tutorials/phase-15/02-heap-operations-insert-and-extract.md"
         },
         {
           "id": "heapify-building-heap-on",
           "sequence": 3,
           "title": "Heapify and Building a Heap in O(n)",
-          "path": "tutorials/phase-12/03-heapify-and-building-a-heap-in-on.md"
+          "path": "tutorials/phase-15/03-heapify-and-building-a-heap-in-on.md"
         },
         {
           "id": "heap-sort",
           "sequence": 4,
           "title": "Heap Sort",
-          "path": "tutorials/phase-12/04-heap-sort.md"
+          "path": "tutorials/phase-15/04-heap-sort.md"
         }
       ]
     },
     {
-      "phase": 13,
+      "phase": 16,
       "phase_title": "Balanced Trees",
       "tutorials": [
         {
           "id": "why-balance",
           "sequence": 1,
           "title": "Why Balance — From O(n) to O(log n)",
-          "path": "tutorials/phase-13/01-why-balance-from-on-to-olog-n.md"
+          "path": "tutorials/phase-16/01-why-balance-from-on-to-olog-n.md"
         },
         {
           "id": "avl-rotations-explained",
           "sequence": 2,
           "title": "AVL Trees — Rotations Explained",
-          "path": "tutorials/phase-13/02-avl-trees-rotations-explained.md"
+          "path": "tutorials/phase-16/02-avl-trees-rotations-explained.md"
         },
         {
           "id": "avl-insert-rebalance",
           "sequence": 3,
           "title": "AVL Insert and Rebalance",
-          "path": "tutorials/phase-13/03-avl-insert-and-rebalance.md"
+          "path": "tutorials/phase-16/03-avl-insert-and-rebalance.md"
         },
         {
           "id": "red-black-trees",
           "sequence": 4,
           "title": "Red-Black Trees — Concepts and Tradeoffs",
-          "path": "tutorials/phase-13/04-red-black-trees-concepts-and-tradeoffs.md"
+          "path": "tutorials/phase-16/04-red-black-trees-concepts-and-tradeoffs.md"
         },
         {
           "id": "b-trees-databases",
           "sequence": 5,
           "title": "B-Trees — How Databases Stay Fast",
-          "path": "tutorials/phase-13/05-b-trees-how-databases-stay-fast.md"
+          "path": "tutorials/phase-16/05-b-trees-how-databases-stay-fast.md"
         }
       ]
     },
     {
-      "phase": 14,
+      "phase": 17,
       "phase_title": "Graphs Foundations",
       "tutorials": [
         {
           "id": "what-is-a-graph",
           "sequence": 1,
           "title": "What Is a Graph — Vertices, Edges, Terminology",
-          "path": "tutorials/phase-14/01-what-is-a-graph-vertices-edges-terminology.md"
+          "path": "tutorials/phase-17/01-what-is-a-graph-vertices-edges-terminology.md"
         },
         {
           "id": "graph-representation",
           "sequence": 2,
           "title": "Graph Representation — Adjacency List vs Matrix",
-          "path": "tutorials/phase-14/02-graph-representation-adjacency-list-vs-matrix.md"
+          "path": "tutorials/phase-17/02-graph-representation-adjacency-list-vs-matrix.md"
         },
         {
           "id": "breadth-first-search",
           "sequence": 3,
           "title": "Breadth-First Search",
-          "path": "tutorials/phase-14/03-breadth-first-search.md"
+          "path": "tutorials/phase-17/03-breadth-first-search.md"
         },
         {
           "id": "depth-first-search",
           "sequence": 4,
           "title": "Depth-First Search",
-          "path": "tutorials/phase-14/04-depth-first-search.md"
+          "path": "tutorials/phase-17/04-depth-first-search.md"
         },
         {
           "id": "cycle-detection",
           "sequence": 5,
           "title": "Cycle Detection in Directed and Undirected Graphs",
-          "path": "tutorials/phase-14/05-cycle-detection-in-directed-and-undirected-graphs.md"
+          "path": "tutorials/phase-17/05-cycle-detection-in-directed-and-undirected-graphs.md"
         }
       ]
     },
     {
-      "phase": 15,
+      "phase": 18,
       "phase_title": "Graphs Shortest Paths",
       "tutorials": [
         {
           "id": "weighted-graphs-shortest-path",
           "sequence": 1,
           "title": "Weighted Graphs and the Shortest Path Problem",
-          "path": "tutorials/phase-15/01-weighted-graphs-and-the-shortest-path-problem.md"
+          "path": "tutorials/phase-18/01-weighted-graphs-and-the-shortest-path-problem.md"
         },
         {
           "id": "dijkstras-algorithm",
           "sequence": 2,
           "title": "Dijkstra's Algorithm",
-          "path": "tutorials/phase-15/02-dijkstras-algorithm.md"
+          "path": "tutorials/phase-18/02-dijkstras-algorithm.md"
         },
         {
           "id": "bellman-ford",
           "sequence": 3,
           "title": "Bellman-Ford Algorithm",
-          "path": "tutorials/phase-15/03-bellman-ford-algorithm.md"
+          "path": "tutorials/phase-18/03-bellman-ford-algorithm.md"
         },
         {
           "id": "bfs-shortest-path-revisited",
           "sequence": 4,
           "title": "Shortest Path in Unweighted Graphs — BFS Revisited",
-          "path": "tutorials/phase-15/04-shortest-path-in-unweighted-graphs-bfs-revisited.md"
+          "path": "tutorials/phase-18/04-shortest-path-in-unweighted-graphs-bfs-revisited.md"
+        },
+        {
+          "id": "floyd-warshall-all-pairs-shortest-paths",
+          "sequence": 5,
+          "title": "Floyd-Warshall — All-Pairs Shortest Paths",
+          "path": "tutorials/phase-18/05-floyd-warshall-all-pairs-shortest-paths.md"
         }
       ]
     },
     {
-      "phase": 16,
+      "phase": 19,
       "phase_title": "Graphs Advanced",
       "tutorials": [
         {
           "id": "topological-sort",
           "sequence": 1,
           "title": "Topological Sort — Kahn's and DFS-Based",
-          "path": "tutorials/phase-16/01-topological-sort-kahns-and-dfs-based.md"
+          "path": "tutorials/phase-19/01-topological-sort-kahns-and-dfs-based.md"
         },
         {
           "id": "union-find",
           "sequence": 2,
           "title": "Union-Find (Disjoint Set Union)",
-          "path": "tutorials/phase-16/02-union-find-disjoint-set-union.md"
+          "path": "tutorials/phase-19/02-union-find-disjoint-set-union.md"
         },
         {
           "id": "kruskal-mst",
           "sequence": 3,
           "title": "Minimum Spanning Tree — Kruskal's Algorithm",
-          "path": "tutorials/phase-16/03-minimum-spanning-tree-kruskals-algorithm.md"
+          "path": "tutorials/phase-19/03-minimum-spanning-tree-kruskals-algorithm.md"
         },
         {
           "id": "prim-mst",
           "sequence": 4,
           "title": "Minimum Spanning Tree — Prim's Algorithm",
-          "path": "tutorials/phase-16/04-minimum-spanning-tree-prims-algorithm.md"
+          "path": "tutorials/phase-19/04-minimum-spanning-tree-prims-algorithm.md"
+        },
+        {
+          "id": "bridges-and-articulation-points",
+          "sequence": 5,
+          "title": "Bridges and Articulation Points",
+          "path": "tutorials/phase-19/05-bridges-and-articulation-points.md"
+        },
+        {
+          "id": "strongly-connected-components",
+          "sequence": 6,
+          "title": "Strongly Connected Components — Kosaraju's Algorithm",
+          "path": "tutorials/phase-19/06-strongly-connected-components.md"
         }
       ]
     },
     {
-      "phase": 17,
+      "phase": 20,
       "phase_title": "Backtracking",
       "tutorials": [
         {
           "id": "what-is-backtracking",
           "sequence": 1,
           "title": "What Is Backtracking — Exhaustive Search with Pruning",
-          "path": "tutorials/phase-17/01-what-is-backtracking-exhaustive-search-with-pruning.md"
+          "path": "tutorials/phase-20/01-what-is-backtracking-exhaustive-search-with-pruning.md"
         },
         {
           "id": "permutations-combinations",
           "sequence": 2,
           "title": "Generating Permutations and Combinations",
-          "path": "tutorials/phase-17/02-generating-permutations-and-combinations.md"
+          "path": "tutorials/phase-20/02-generating-permutations-and-combinations.md"
         },
         {
           "id": "n-queens",
           "sequence": 3,
           "title": "N-Queens Problem",
-          "path": "tutorials/phase-17/03-n-queens-problem.md"
+          "path": "tutorials/phase-20/03-n-queens-problem.md"
         },
         {
           "id": "sudoku-solver",
           "sequence": 4,
           "title": "Sudoku Solver",
-          "path": "tutorials/phase-17/04-sudoku-solver.md"
+          "path": "tutorials/phase-20/04-sudoku-solver.md"
         }
       ]
     },
     {
-      "phase": 18,
+      "phase": 21,
       "phase_title": "Dynamic Programming Introduction",
       "tutorials": [
         {
           "id": "why-dynamic-programming",
           "sequence": 1,
           "title": "Why Dynamic Programming — From Recursion to Memoization",
-          "path": "tutorials/phase-18/01-why-dynamic-programming-from-recursion-to-memoization.md"
+          "path": "tutorials/phase-21/01-why-dynamic-programming-from-recursion-to-memoization.md"
         },
         {
           "id": "fibonacci-top-down-vs-bottom-up",
           "sequence": 2,
           "title": "Fibonacci — Top-Down vs Bottom-Up",
-          "path": "tutorials/phase-18/02-fibonacci-top-down-vs-bottom-up.md"
+          "path": "tutorials/phase-21/02-fibonacci-top-down-vs-bottom-up.md"
         },
         {
           "id": "climbing-stairs-and-coin-change",
           "sequence": 3,
           "title": "Climbing Stairs and Coin Change",
-          "path": "tutorials/phase-18/03-climbing-stairs-and-coin-change.md"
+          "path": "tutorials/phase-21/03-climbing-stairs-and-coin-change.md"
         },
         {
           "id": "longest-increasing-subsequence",
           "sequence": 4,
           "title": "Longest Increasing Subsequence",
-          "path": "tutorials/phase-18/04-longest-increasing-subsequence.md"
+          "path": "tutorials/phase-21/04-longest-increasing-subsequence.md"
         },
         {
           "id": "01-knapsack",
           "sequence": 5,
           "title": "0/1 Knapsack Problem",
-          "path": "tutorials/phase-18/05-01-knapsack-problem.md"
+          "path": "tutorials/phase-21/05-01-knapsack-problem.md"
         }
       ]
     },
     {
-      "phase": 19,
+      "phase": 22,
       "phase_title": "Dynamic Programming Intermediate",
       "tutorials": [
         {
           "id": "longest-common-subsequence",
           "sequence": 1,
           "title": "Longest Common Subsequence",
-          "path": "tutorials/phase-19/01-longest-common-subsequence.md"
+          "path": "tutorials/phase-22/01-longest-common-subsequence.md"
         },
         {
           "id": "edit-distance",
           "sequence": 2,
           "title": "Edit Distance",
-          "path": "tutorials/phase-19/02-edit-distance.md"
+          "path": "tutorials/phase-22/02-edit-distance.md"
         },
         {
           "id": "matrix-chain-multiplication",
           "sequence": 3,
           "title": "Matrix Chain Multiplication",
-          "path": "tutorials/phase-19/03-matrix-chain-multiplication.md"
+          "path": "tutorials/phase-22/03-matrix-chain-multiplication.md"
         },
         {
           "id": "dp-on-grids",
           "sequence": 4,
           "title": "DP on Grids — Unique Paths and Min Cost Path",
-          "path": "tutorials/phase-19/04-dp-on-grids-unique-paths-and-min-cost-path.md"
+          "path": "tutorials/phase-22/04-dp-on-grids-unique-paths-and-min-cost-path.md"
         }
       ]
     },
     {
-      "phase": 20,
+      "phase": 23,
       "phase_title": "Greedy Algorithms",
       "tutorials": [
         {
           "id": "greedy-paradigm",
           "sequence": 1,
           "title": "The Greedy Paradigm — When Local Optimum Equals Global",
-          "path": "tutorials/phase-20/01-the-greedy-paradigm-when-local-optimum-equals-global.md"
+          "path": "tutorials/phase-23/01-the-greedy-paradigm-when-local-optimum-equals-global.md"
         },
         {
           "id": "activity-selection",
           "sequence": 2,
           "title": "Activity Selection and Interval Scheduling",
-          "path": "tutorials/phase-20/02-activity-selection-and-interval-scheduling.md"
+          "path": "tutorials/phase-23/02-activity-selection-and-interval-scheduling.md"
         },
         {
           "id": "huffman-coding",
           "sequence": 3,
           "title": "Huffman Coding",
-          "path": "tutorials/phase-20/03-huffman-coding.md"
+          "path": "tutorials/phase-23/03-huffman-coding.md"
         },
         {
           "id": "fractional-knapsack-greedy-vs-dp",
           "sequence": 4,
           "title": "Fractional Knapsack — Greedy vs DP Knapsack",
-          "path": "tutorials/phase-20/04-fractional-knapsack-greedy-vs-dp-knapsack.md"
+          "path": "tutorials/phase-23/04-fractional-knapsack-greedy-vs-dp-knapsack.md"
         }
       ]
     },
     {
-      "phase": 21,
+      "phase": 24,
       "phase_title": "Tries and String Algorithms",
       "tutorials": [
         {
           "id": "trie-prefix-tree",
           "sequence": 1,
           "title": "The Trie — Prefix Tree Structure",
-          "path": "tutorials/phase-21/01-the-trie-prefix-tree-structure.md"
+          "path": "tutorials/phase-24/01-the-trie-prefix-tree-structure.md"
         },
         {
           "id": "trie-insert-search-autocomplete",
           "sequence": 2,
           "title": "Trie Insert, Search, and Autocomplete",
-          "path": "tutorials/phase-21/02-trie-insert-search-and-autocomplete.md"
+          "path": "tutorials/phase-24/02-trie-insert-search-and-autocomplete.md"
         },
         {
           "id": "string-matching-kmp",
           "sequence": 3,
           "title": "String Matching — Brute Force and KMP",
-          "path": "tutorials/phase-21/03-string-matching-brute-force-and-kmp.md"
+          "path": "tutorials/phase-24/03-string-matching-brute-force-and-kmp.md"
         },
         {
           "id": "rabin-karp-rolling-hash",
           "sequence": 4,
           "title": "Rabin-Karp — Rolling Hash for Pattern Search",
-          "path": "tutorials/phase-21/04-rabin-karp-rolling-hash-for-pattern-search.md"
+          "path": "tutorials/phase-24/04-rabin-karp-rolling-hash-for-pattern-search.md"
         }
       ]
     },
     {
-      "phase": 22,
+      "phase": 25,
       "phase_title": "Advanced Data Structures",
       "tutorials": [
         {
           "id": "segment-tree-build-query-update",
           "sequence": 1,
           "title": "Segment Tree — Build, Query, Update",
-          "path": "tutorials/phase-22/01-segment-tree-build-query-update.md"
+          "path": "tutorials/phase-25/01-segment-tree-build-query-update.md"
         },
         {
           "id": "lazy-propagation-segment-tree",
           "sequence": 2,
           "title": "Lazy Propagation on Segment Trees",
-          "path": "tutorials/phase-22/02-lazy-propagation-on-segment-trees.md"
+          "path": "tutorials/phase-25/02-lazy-propagation-on-segment-trees.md"
         },
         {
           "id": "fenwick-tree-bit",
           "sequence": 3,
           "title": "Fenwick Tree (Binary Indexed Tree)",
-          "path": "tutorials/phase-22/03-fenwick-tree-binary-indexed-tree.md"
+          "path": "tutorials/phase-25/03-fenwick-tree-binary-indexed-tree.md"
         },
         {
           "id": "sparse-table-rmq",
           "sequence": 4,
           "title": "Sparse Table for Range Minimum Queries",
-          "path": "tutorials/phase-22/04-sparse-table-for-range-minimum-queries.md"
+          "path": "tutorials/phase-25/04-sparse-table-for-range-minimum-queries.md"
         }
       ]
     },
     {
-      "phase": 23,
+      "phase": 26,
       "phase_title": "Algorithm Design Paradigms Review",
       "tutorials": [
         {
           "id": "choosing-algorithm-paradigm",
           "sequence": 1,
           "title": "Brute Force, Greedy, DP, Divide-and-Conquer — Choosing the Right Tool",
-          "path": "tutorials/phase-23/01-brute-force-greedy-dp-divide-and-conquer-choosing-the-right-tool.md"
+          "path": "tutorials/phase-26/01-brute-force-greedy-dp-divide-and-conquer-choosing-the-right-tool.md"
         },
         {
           "id": "problem-decomposition",
           "sequence": 2,
           "title": "Problem Decomposition — Reading a Problem and Picking a Strategy",
-          "path": "tutorials/phase-23/02-problem-decomposition-reading-a-problem-and-picking-a-strategy.md"
+          "path": "tutorials/phase-26/02-problem-decomposition-reading-a-problem-and-picking-a-strategy.md"
         },
         {
           "id": "hybrid-problems",
           "sequence": 3,
           "title": "Hybrid Problems — Combining Graph, DP, and Greedy",
-          "path": "tutorials/phase-23/03-hybrid-problems-combining-graph-dp-and-greedy.md"
+          "path": "tutorials/phase-26/03-hybrid-problems-combining-graph-dp-and-greedy.md"
         }
       ]
     },
     {
-      "phase": 24,
+      "phase": 27,
       "phase_title": "Mastery Capstone Projects",
       "tutorials": [
         {
           "id": "capstone-lru-cache",
           "sequence": 1,
           "title": "Capstone — LRU Cache (Hash Map + Doubly Linked List)",
-          "path": "tutorials/phase-24/01-capstone-lru-cache.md"
+          "path": "tutorials/phase-27/01-capstone-lru-cache.md"
         },
         {
           "id": "capstone-weighted-grid",
           "sequence": 2,
           "title": "Capstone — Shortest Path in a Weighted Grid (Dijkstra + DP)",
-          "path": "tutorials/phase-24/02-capstone-shortest-path-in-a-weighted-grid.md"
+          "path": "tutorials/phase-27/02-capstone-shortest-path-in-a-weighted-grid.md"
         },
         {
           "id": "capstone-autocomplete",
           "sequence": 3,
           "title": "Capstone — Text Autocomplete Engine (Trie + Heap)",
-          "path": "tutorials/phase-24/03-capstone-text-autocomplete-engine.md"
+          "path": "tutorials/phase-27/03-capstone-text-autocomplete-engine.md"
         },
         {
           "id": "capstone-task-scheduler",
           "sequence": 4,
           "title": "Capstone — Task Scheduler (Graph + Greedy + Priority Queue)",
-          "path": "tutorials/phase-24/04-capstone-task-scheduler.md"
+          "path": "tutorials/phase-27/04-capstone-task-scheduler.md"
         }
       ]
     },
     {
-      "phase": 25,
+      "phase": 28,
       "phase_title": "Array Scanning Patterns",
       "tutorials": [
         {
           "id": "prefix-sum-range-queries",
           "sequence": 1,
           "title": "Prefix Sum — Range Queries in O(1)",
-          "path": "tutorials/phase-25/01-prefix-sum-range-queries-in-o1.md"
+          "path": "tutorials/phase-28/01-prefix-sum-range-queries-in-o1.md"
         },
         {
           "id": "sliding-window-fixed-size",
           "sequence": 2,
           "title": "Sliding Window — Fixed Size",
-          "path": "tutorials/phase-25/02-sliding-window-fixed-size.md"
+          "path": "tutorials/phase-28/02-sliding-window-fixed-size.md"
         },
         {
           "id": "sliding-window-variable-size",
           "sequence": 3,
           "title": "Sliding Window — Variable Size",
-          "path": "tutorials/phase-25/03-sliding-window-variable-size.md"
+          "path": "tutorials/phase-28/03-sliding-window-variable-size.md"
         },
         {
           "id": "two-pointers-converging-and-partitioning",
           "sequence": 4,
           "title": "Two Pointers — Converging and Partitioning",
-          "path": "tutorials/phase-25/04-two-pointers-converging-and-partitioning.md"
+          "path": "tutorials/phase-28/04-two-pointers-converging-and-partitioning.md"
         }
       ]
     },
     {
-      "phase": 26,
+      "phase": 29,
       "phase_title": "Linked List Patterns",
       "tutorials": [
         {
           "id": "fast-and-slow-pointers",
           "sequence": 1,
           "title": "Fast and Slow Pointers — Cycles and Midpoints",
-          "path": "tutorials/phase-26/01-fast-and-slow-pointers.md"
+          "path": "tutorials/phase-29/01-fast-and-slow-pointers.md"
         },
         {
           "id": "in-place-linked-list-reversal",
           "sequence": 2,
           "title": "In-Place Linked List Reversal",
-          "path": "tutorials/phase-26/02-in-place-linked-list-reversal.md"
+          "path": "tutorials/phase-29/02-in-place-linked-list-reversal.md"
         },
         {
           "id": "cyclic-sort",
           "sequence": 3,
           "title": "Cyclic Sort — Numbers in Their Home Index",
-          "path": "tutorials/phase-26/03-cyclic-sort.md"
+          "path": "tutorials/phase-29/03-cyclic-sort.md"
         }
       ]
     },
     {
-      "phase": 27,
+      "phase": 30,
       "phase_title": "Interval and Matrix Patterns",
       "tutorials": [
         {
           "id": "overlapping-intervals",
           "sequence": 1,
           "title": "\"Overlapping Intervals — Merge, Insert, Schedule\"",
-          "path": "tutorials/phase-27/01-overlapping-intervals.md"
+          "path": "tutorials/phase-30/01-overlapping-intervals.md"
         },
         {
           "id": "matrix-traversal-spiral-rotate-zeroes",
           "sequence": 2,
           "title": "Matrix Traversal — Spiral, Rotate, Zeroes",
-          "path": "tutorials/phase-27/02-matrix-traversal-spiral-rotate-zeroes.md"
+          "path": "tutorials/phase-30/02-matrix-traversal-spiral-rotate-zeroes.md"
         },
         {
           "id": "matrix-search-and-flood-fill",
           "sequence": 3,
           "title": "\"Matrix Search and Flood Fill\"",
-          "path": "tutorials/phase-27/03-matrix-search-and-flood-fill.md"
+          "path": "tutorials/phase-30/03-matrix-search-and-flood-fill.md"
         }
       ]
     },
     {
-      "phase": 28,
+      "phase": 31,
       "phase_title": "Binary Search and Stack Patterns",
       "tutorials": [
         {
           "id": "modified-binary-search-rotated-arrays",
           "sequence": 1,
           "title": "Modified Binary Search — Rotated Arrays",
-          "path": "tutorials/phase-28/01-modified-binary-search-rotated-arrays.md"
+          "path": "tutorials/phase-31/01-modified-binary-search-rotated-arrays.md"
         },
         {
           "id": "binary-search-on-answer-space",
           "sequence": 2,
           "title": "Binary Search on the Answer Space",
-          "path": "tutorials/phase-28/02-binary-search-on-the-answer-space.md"
+          "path": "tutorials/phase-31/02-binary-search-on-the-answer-space.md"
         },
         {
           "id": "monotonic-stack-next-greater-element",
           "sequence": 3,
           "title": "Monotonic Stack — Next Greater Element",
-          "path": "tutorials/phase-28/03-monotonic-stack-next-greater-element.md"
+          "path": "tutorials/phase-31/03-monotonic-stack-next-greater-element.md"
         },
         {
           "id": "bitwise-xor-finding-the-odd-one-out",
           "sequence": 4,
           "title": "Bitwise XOR — Finding the Odd One Out",
-          "path": "tutorials/phase-28/04-bitwise-xor-finding-the-odd-one-out.md"
+          "path": "tutorials/phase-31/04-bitwise-xor-finding-the-odd-one-out.md"
         }
       ]
     },
     {
-      "phase": 29,
+      "phase": 32,
       "phase_title": "Heap Patterns",
       "tutorials": [
         {
           "id": "top-k-elements",
           "sequence": 1,
           "title": "\"Top K Elements — Heaps and Quickselect\"",
-          "path": "tutorials/phase-29/01-top-k-elements.md"
+          "path": "tutorials/phase-32/01-top-k-elements.md"
         },
         {
           "id": "k-way-merge",
           "sequence": 2,
           "title": "\"K-Way Merge — Merging Sorted Streams\"",
-          "path": "tutorials/phase-29/02-k-way-merge.md"
+          "path": "tutorials/phase-32/02-k-way-merge.md"
         },
         {
           "id": "two-heaps-tracking-the-running-median",
           "sequence": 3,
           "title": "\"Two Heaps — Tracking the Running Median\"",
-          "path": "tutorials/phase-29/03-two-heaps-tracking-the-running-median.md"
+          "path": "tutorials/phase-32/03-two-heaps-tracking-the-running-median.md"
         }
       ]
     },
     {
-      "phase": 30,
+      "phase": 33,
       "phase_title": "Tree Problem Patterns",
       "tutorials": [
         {
           "id": "level-order-variants",
           "sequence": 1,
           "title": "\"Level-Order Variants — Zigzag, Right View, Depth\"",
-          "path": "tutorials/phase-30/01-level-order-variants.md"
+          "path": "tutorials/phase-33/01-level-order-variants.md"
         },
         {
           "id": "root-to-leaf-path-sum",
           "sequence": 2,
           "title": "\"Root-to-Leaf and Path Sum Problems\"",
-          "path": "tutorials/phase-30/02-root-to-leaf-and-path-sum-problems.md"
+          "path": "tutorials/phase-33/02-root-to-leaf-and-path-sum-problems.md"
         },
         {
           "id": "tree-construction-from-traversals",
           "sequence": 3,
           "title": "\"Tree Construction from Traversals\"",
-          "path": "tutorials/phase-30/03-tree-construction-from-traversals.md"
+          "path": "tutorials/phase-33/03-tree-construction-from-traversals.md"
         },
         {
           "id": "bst-patterns-validate-kth-lca",
           "sequence": 4,
           "title": "\"BST Patterns — Validate, Kth, LCA\"",
-          "path": "tutorials/phase-30/04-bst-patterns-validate-kth-lca.md"
+          "path": "tutorials/phase-33/04-bst-patterns-validate-kth-lca.md"
+        },
+        {
+          "id": "general-tree-lca-and-diameter",
+          "sequence": 5,
+          "title": "\"General-Tree LCA and Tree Diameter\"",
+          "path": "tutorials/phase-33/05-general-tree-lca-and-diameter.md"
+        },
+        {
+          "id": "serialize-deserialize-and-morris-traversal",
+          "sequence": 6,
+          "title": "\"Serialize/Deserialize and Morris Traversal\"",
+          "path": "tutorials/phase-33/06-serialize-deserialize-and-morris-traversal.md"
         }
       ]
     },
     {
-      "phase": 31,
+      "phase": 34,
       "phase_title": "Graph Problem Patterns",
       "tutorials": [
         {
           "id": "bfs-patterns-shortest-path-multi-source",
           "sequence": 1,
           "title": "\"BFS Patterns — Shortest Path and Multi-Source\"",
-          "path": "tutorials/phase-31/01-bfs-patterns-shortest-path-and-multi-source.md"
+          "path": "tutorials/phase-34/01-bfs-patterns-shortest-path-and-multi-source.md"
         },
         {
           "id": "dfs-patterns-components-cycles-paths",
           "sequence": 2,
           "title": "\"DFS Patterns — Components, Cycles, Paths\"",
-          "path": "tutorials/phase-31/02-dfs-patterns-components-cycles-paths.md"
+          "path": "tutorials/phase-34/02-dfs-patterns-components-cycles-paths.md"
         },
         {
           "id": "topological-sort-dependency-resolution",
           "sequence": 3,
           "title": "\"Topological Sort — Dependency Resolution\"",
-          "path": "tutorials/phase-31/03-topological-sort-dependency-resolution.md"
+          "path": "tutorials/phase-34/03-topological-sort-dependency-resolution.md"
         },
         {
           "id": "union-find-dynamic-connectivity",
           "sequence": 4,
           "title": "\"Union-Find — Dynamic Connectivity\"",
-          "path": "tutorials/phase-31/04-union-find-dynamic-connectivity.md"
+          "path": "tutorials/phase-34/04-union-find-dynamic-connectivity.md"
         }
       ]
     },
     {
-      "phase": 32,
+      "phase": 35,
       "phase_title": "Dynamic Programming Patterns",
       "tutorials": [
         {
           "id": "take-or-not-take-dp",
           "sequence": 1,
           "title": "\"Take or Not Take — 0/1 Choice DP\"",
-          "path": "tutorials/phase-32/01-take-or-not-take.md"
+          "path": "tutorials/phase-35/01-take-or-not-take.md"
         },
         {
           "id": "infinite-supply-unbounded-dp",
           "sequence": 2,
           "title": "\"Infinite Supply — Unbounded Knapsack\"",
-          "path": "tutorials/phase-32/02-infinite-supply-unbounded-knapsack.md"
+          "path": "tutorials/phase-35/02-infinite-supply-unbounded-knapsack.md"
         },
         {
           "id": "lis-and-variants",
           "sequence": 3,
           "title": "\"Longest Increasing Subsequence and Variants\"",
-          "path": "tutorials/phase-32/03-longest-increasing-subsequence-and-variants.md"
+          "path": "tutorials/phase-35/03-longest-increasing-subsequence-and-variants.md"
         },
         {
           "id": "dp-on-strings",
           "sequence": 4,
           "title": "\"DP on Strings — Edit Distance, LCS, Palindromes\"",
-          "path": "tutorials/phase-32/04-dp-on-strings.md"
+          "path": "tutorials/phase-35/04-dp-on-strings.md"
         },
         {
           "id": "stocks-grids-state-machine-dp",
           "sequence": 5,
           "title": "\"Stocks, Grids, and State Machine DP\"",
-          "path": "tutorials/phase-32/05-stocks-grids-and-state-machine-dp.md"
+          "path": "tutorials/phase-35/05-stocks-grids-and-state-machine-dp.md"
+        },
+        {
+          "id": "bitmask-dp",
+          "sequence": 6,
+          "title": "\"Bitmask DP — Subset Enumeration as State\"",
+          "path": "tutorials/phase-35/06-bitmask-dp.md"
         }
       ]
     },
     {
-      "phase": 33,
+      "phase": 36,
       "phase_title": "Greedy and Data Structure Design",
       "tutorials": [
         {
           "id": "greedy-scheduling-resource-allocation",
           "sequence": 1,
           "title": "\"Greedy Scheduling and Resource Allocation\"",
-          "path": "tutorials/phase-33/01-greedy-scheduling-and-resource-allocation.md"
+          "path": "tutorials/phase-36/01-greedy-scheduling-and-resource-allocation.md"
         },
         {
           "id": "greedy-strings-parentheses",
           "sequence": 2,
           "title": "\"Greedy on Strings and Parentheses\"",
-          "path": "tutorials/phase-33/02-greedy-on-strings-and-parentheses.md"
+          "path": "tutorials/phase-36/02-greedy-on-strings-and-parentheses.md"
         },
         {
           "id": "design-lru-cache",
           "sequence": 3,
           "title": "\"Design — LRU Cache\"",
-          "path": "tutorials/phase-33/03-design-lru-cache.md"
+          "path": "tutorials/phase-36/03-design-lru-cache.md"
         },
         {
           "id": "design-combining-structures",
           "sequence": 4,
           "title": "\"Design — Combining Simple Structures\"",
-          "path": "tutorials/phase-33/04-design-combining-simple-structures.md"
+          "path": "tutorials/phase-36/04-design-combining-simple-structures.md"
         }
       ]
     }

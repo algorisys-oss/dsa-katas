@@ -446,7 +446,7 @@ As n grows by 10x, findMax grows by 10x (linear). hasDuplicates grows by 100x (q
 
 - **Always ask "what happens if the input doubles?"** This question reveals the growth pattern instantly.
 - **Count the loops.** One loop over n elements → probably O(n). Two nested loops → probably O(n²). No loops → probably O(1). This is a rough heuristic, not a rule.
-- **Best case, worst case, average case** all exist. Big-O typically describes the worst case unless stated otherwise. We'll see average case analysis when we study quicksort in Phase 08.
+- **Best case, worst case, average case** all exist. Big-O typically describes the worst case unless stated otherwise. We'll see average case analysis when we study quicksort in Phase 11.
 - Next: we'll see O(1), O(n), and O(n²) side by side on concrete problems — making the differences visceral.
 
 ## Practice Exercises

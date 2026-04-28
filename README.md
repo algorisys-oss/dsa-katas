@@ -21,53 +21,56 @@ Each tutorial follows a consistent structure:
 
 ## Curriculum
 
-34 phases, 149 tutorials.
+37 phases, 166 tutorials.
 
-### Foundations (Phases 00–24)
+### Foundations (Phases 00–27)
 
 | Phase | Topic | Tutorials |
 |-------|-------|-----------|
 | 00 | Thinking Like a Programmer | 5 |
-| 01 | Your First Code (JS + C99) | 5 |
+| 01 | Your First Code (JS + C99) | 6 |
 | 02 | Arrays and Complexity | 6 |
-| 03 | Searching | 4 |
-| 04 | Basic Sorting | 5 |
-| 05 | Recursion | 5 |
-| 06 | Linked Lists | 5 |
-| 07 | Stacks and Queues | 5 |
-| 08 | Efficient Sorting | 5 |
-| 09 | Hash Tables | 5 |
-| 10 | Trees Foundations | 5 |
-| 11 | Binary Search Trees | 4 |
-| 12 | Heaps and Priority Queues | 4 |
-| 13 | Balanced Trees (AVL, Red-Black, B-Trees) | 5 |
-| 14 | Graphs Foundations | 5 |
-| 15 | Graphs — Shortest Paths | 4 |
-| 16 | Graphs — Advanced | 4 |
-| 17 | Backtracking | 4 |
-| 18 | Dynamic Programming — Introduction | 5 |
-| 19 | Dynamic Programming — Intermediate | 4 |
-| 20 | Greedy Algorithms | 4 |
-| 21 | Tries and String Algorithms | 4 |
-| 22 | Advanced Data Structures | 4 |
-| 23 | Algorithm Design Paradigms Review | 3 |
-| 24 | Mastery Capstone Projects | 4 |
+| 03 | Strings Foundations | 4 |
+| 04 | Searching | 4 |
+| 05 | Bit Manipulation | 4 |
+| 06 | Math for DSA | 4 |
+| 07 | Basic Sorting | 5 |
+| 08 | Recursion | 5 |
+| 09 | Linked Lists | 5 |
+| 10 | Stacks and Queues | 5 |
+| 11 | Efficient Sorting | 5 |
+| 12 | Hash Tables | 5 |
+| 13 | Trees Foundations | 5 |
+| 14 | Binary Search Trees | 4 |
+| 15 | Heaps and Priority Queues | 4 |
+| 16 | Balanced Trees (AVL, Red-Black, B-Trees) | 5 |
+| 17 | Graphs Foundations | 5 |
+| 18 | Graphs — Shortest Paths (incl. Floyd-Warshall) | 5 |
+| 19 | Graphs — Advanced (incl. Bridges, SCC) | 6 |
+| 20 | Backtracking | 4 |
+| 21 | Dynamic Programming — Introduction | 5 |
+| 22 | Dynamic Programming — Intermediate | 4 |
+| 23 | Greedy Algorithms | 4 |
+| 24 | Tries and String Algorithms | 4 |
+| 25 | Advanced Data Structures | 4 |
+| 26 | Algorithm Design Paradigms Review | 3 |
+| 27 | Mastery Capstone Projects | 4 |
 
-### DSA Patterns (Phases 25–33)
+### DSA Patterns (Phases 28–36)
 
 Pattern-focused tutorials for interview preparation, building on the foundations.
 
 | Phase | Topic | Tutorials |
 |-------|-------|-----------|
-| 25 | Array Scanning Patterns (Prefix Sum, Sliding Window, Two Pointers) | 4 |
-| 26 | Linked List Patterns (Fast/Slow, Reversal, Cyclic Sort) | 3 |
-| 27 | Interval and Matrix Patterns | 3 |
-| 28 | Binary Search and Stack Patterns (Monotonic Stack, XOR) | 4 |
-| 29 | Heap Patterns (Top K, K-Way Merge, Two Heaps) | 3 |
-| 30 | Tree Problem Patterns (Level-Order, Paths, Construction, BST) | 4 |
-| 31 | Graph Problem Patterns (BFS, DFS, Topo Sort, Union-Find) | 4 |
-| 32 | Dynamic Programming Patterns (Knapsack, LIS, Strings, Stocks) | 5 |
-| 33 | Greedy and Data Structure Design (LRU Cache, Min Stack) | 4 |
+| 28 | Array Scanning Patterns (Prefix Sum, Sliding Window, Two Pointers) | 4 |
+| 29 | Linked List Patterns (Fast/Slow, Reversal, Cyclic Sort) | 3 |
+| 30 | Interval and Matrix Patterns | 3 |
+| 31 | Binary Search and Stack Patterns (Monotonic Stack, XOR) | 4 |
+| 32 | Heap Patterns (Top K, K-Way Merge, Two Heaps) | 3 |
+| 33 | Tree Problem Patterns (incl. LCA, Diameter, Morris) | 6 |
+| 34 | Graph Problem Patterns (BFS, DFS, Topo Sort, Union-Find) | 4 |
+| 35 | Dynamic Programming Patterns (incl. Bitmask DP) | 6 |
+| 36 | Greedy and Data Structure Design (LRU Cache, Min Stack) | 4 |
 
 ## Interactive Visualizations
 
@@ -94,7 +97,7 @@ dsa/
 │   ├── phase-00/          # Thinking Like a Programmer
 │   ├── phase-01/          # Your First Code
 │   ├── ...
-│   └── phase-33/          # Greedy and Data Structure Design
+│   └── phase-36/          # Greedy and Data Structure Design
 ├── scripts/
 │   └── build-index.js     # Generate tutorial-index.json
 └── frontend/
